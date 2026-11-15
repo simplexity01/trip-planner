@@ -16,6 +16,9 @@
 | 目的地 | 天数 | 季节 | 文件 |
 | --- | --- | --- | --- |
 | 东京 · 富士山 · 箱根 | 7 天 6 晚 | 12 月上旬 | [tokyo_fuji_hakone_travel_guide.html](tokyo_fuji_hakone_travel_guide.html) |
+| 北海道冬日 | 7 天 6 晚 | 冬季 | [hokkaido_winter_travel_guide.html](hokkaido_winter_travel_guide.html) |
+
+在线访问：[https://simplexity01.github.io/trip-planner/](https://simplexity01.github.io/trip-planner/)
 
 ### 东京 · 富士山 · 箱根（7 天 6 晚）
 
@@ -30,7 +33,26 @@
 - 出发前检查清单
 - 官方信息与快速入口
 
+### 北海道冬日（7 天 6 晚）
+
+两人同行，冬季冰雪路线，进出 **新千岁机场**：
+**札幌（D1–D3、D6–D7 住宿）→ 小樽（D3 当天往返）→ 登别温泉（D4）→ 洞爷湖（D5）→ 返回札幌**。
+手册包含：
+
+- 旅行概览与路线图
+- 七天行程总览与每日详细行程
+- 酒店精选（札幌连住 + 登别/洞爷温泉旅馆）
+- 交通攻略（JR、特急、市内交通）
+- 景点与体验指南、美食地图
+- 双人预算参考
+- 冬季出行注意事项与行李准备清单
+
 ## 如何查看
+
+**在线访问（推荐）**：[https://simplexity01.github.io/trip-planner/](https://simplexity01.github.io/trip-planner/)
+—— 合集首页（index.html），每份手册一个卡片，点击进入。
+
+**本地查看**：
 
 1. 克隆仓库：
 
@@ -40,7 +62,7 @@
 
 2. 用浏览器直接打开对应的 `.html` 文件即可，无需安装任何东西。
 
-也可以在 GitHub 上直接点击 HTML 文件预览，或后续配置 GitHub Pages 在线访问。
+也可以在 GitHub 上直接点击 HTML 文件预览。
 
 ## 目录与命名约定
 
@@ -49,7 +71,9 @@
 ```
 trip-planner/
 ├── README.md
+├── index.html                            # 合集首页（GitHub Pages 入口）
 ├── tokyo_fuji_hakone_travel_guide.html   # 东京·富士山·箱根
+├── hokkaido_winter_travel_guide.html     # 北海道冬日
 └── <destination>_travel_guide.html       # 以后新增的目的地
 ```
 
