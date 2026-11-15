@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>北海道冬日双人旅行手册 · HOKKAIDO WINTER ESCAPE</title>
+<meta name="description" content="2026年12月16–22日 北京出发 7天6晚 札幌·小樽·登别·洞爷湖 双人冬日旅行电子手册">
+<style>
+:root{
+  --navy:#17324D; --navy2:#0f2236; --ice:#EAF3F7; --snow:#FBFAF7; --gold:#BD9560; --ink:#24313B;
+  --line:#d9e2e8; --mute:#5d6b76; --warn:#8a4b2a; --ok:#2f6b57;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun","Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans SC","Segoe UI",sans-serif;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:74px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--snow);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.75;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+a{color:var(--navy);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;word-break:break-word}
+a:hover{color:#8a6a3d}
+img,svg{max-width:100%}
+h1,h2,h3,h4{font-family:var(--serif);color:var(--navy);line-height:1.35;margin:0}
+p{margin:.4em 0}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+
+/* NAV */
+#nav{position:sticky;top:0;z-index:50;background:rgba(251,250,247,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+#nav .in{max-width:var(--max);margin:0 auto;display:flex;align-items:center;gap:14px;padding:0 12px 0 20px;height:54px}
+#nav .brand{font-family:var(--serif);font-weight:700;color:var(--navy);white-space:nowrap;letter-spacing:.08em;font-size:15px}
+#nav ul{list-style:none;margin:0;padding:0;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1}
+#nav ul::-webkit-scrollbar{display:none}
+#nav a{display:block;padding:8px 11px;font-size:14px;color:var(--ink);text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent}
+#nav a.on{color:var(--navy);border-bottom-color:var(--gold);font-weight:600}
+
+/* COVER */
+.cover{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--navy2)}
+.cover .bg{position:absolute;inset:0}
+.cover .bg svg{width:100%;height:100%;display:block}
+.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,34,54,.15) 0%,rgba(15,34,54,.15) 35%,rgba(15,34,54,.82) 100%)}
+.cover .txt{position:relative;z-index:2;padding:0 20px 8vh;max-width:var(--max);margin:0 auto;width:100%}
+.cover .eyebrow{letter-spacing:.42em;font-size:13px;color:#e4cda6;text-transform:uppercase}
+.cover h1{color:#fff;font-size:clamp(34px,7vw,76px);letter-spacing:.06em;margin:.25em 0 .1em;font-weight:700}
+.cover .sub{font-family:var(--serif);letter-spacing:.3em;font-size:clamp(14px,2.2vw,22px);color:#f3ead9}
+.cover .rule{width:70px;height:1px;background:var(--gold);margin:22px 0}
+.cover .meta{display:flex;flex-wrap:wrap;gap:10px 30px;font-size:15px}
+.cover .meta div span{display:block;font-size:11px;letter-spacing:.2em;color:#d9c39a;text-transform:uppercase}
+.cover .meta div b{font-weight:500;font-size:17px}
+.cover .scroll{position:absolute;right:20px;bottom:18px;z-index:2;font-size:11px;letter-spacing:.3em;color:#e4cda6;writing-mode:vertical-rl}
+
+/* SECTIONS */
+section.sec{padding:76px 0 30px}
+.sec-h{display:flex;align-items:baseline;gap:16px;margin-bottom:8px;border-bottom:1px solid var(--line);padding-bottom:14px;flex-wrap:wrap}
+.sec-h .no{font-family:var(--serif);color:var(--gold);font-size:15px;letter-spacing:.2em}
+.sec-h h2{font-size:clamp(26px,4vw,38px);letter-spacing:.05em}
+.sec-h .en{margin-left:auto;font-size:11px;letter-spacing:.3em;color:var(--mute);text-transform:uppercase}
+.lead{color:var(--mute);max-width:820px;margin:14px 0 26px}
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:6px;padding:20px 22px}
+.card.ice{background:var(--ice);border-color:#d3e3eb}
+.card h3{font-size:19px;margin-bottom:6px}
+.card h4{font-size:16px;margin:12px 0 4px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:15px;margin:6px 0}
+.kv dt{color:var(--mute)}.kv dd{margin:0}
+ul.clean{margin:.3em 0;padding-left:1.15em}
+ul.clean li{margin:.2em 0}
+.tag{display:inline-block;font-size:11px;line-height:1;padding:3px 6px;border-radius:3px;margin:0 3px;vertical-align:1px;font-family:var(--sans);letter-spacing:.04em;white-space:nowrap}
+.t-chk{background:#f6e7d7;color:var(--warn);border:1px solid #e6c9a7}
+.t-est{background:#eef1f4;color:#4a5864;border:1px solid #cfd8de}
+.t-ok{background:#e3f1ec;color:var(--ok);border:1px solid #bddacf}
+.note{border-left:3px solid var(--gold);background:#fff;padding:12px 16px;margin:16px 0;font-size:15px}
+.note.warn{border-left-color:#b5532b;background:#fff7f1}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin:10px 0 0}
+
+/* PHOTO */
+figure.ph{position:relative;margin:0;overflow:hidden;border-radius:6px;background:var(--navy);aspect-ratio:16/10}
+figure.ph svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+figure.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+figure.ph figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 8px;font-size:11.5px;line-height:1.4;color:#fff;background:linear-gradient(0deg,rgba(10,22,36,.78),transparent)}
+figure.ph figcaption a{color:#f0dcb6;text-decoration-color:rgba(240,220,182,.5)}
+figure.ph .artnote{opacity:.9}
+figure.ph.has .artnote{display:none}
+figure.ph.tall{aspect-ratio:4/5}.figure.ph.wide{aspect-ratio:21/9}
+
+/* ROUTE MAP */
+.mapbox{background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px}
+.mapbox svg{width:100%;height:auto;display:block}
+.legendrow{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;padding:8px 10px 2px;color:var(--mute)}
+.legendrow b{color:var(--navy)}
+
+/* DAY OVERVIEW */
+.dayo{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}
+.dayo a{display:block;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:4px;padding:12px 12px 14px;transition:transform .15s}
+.dayo a:hover{transform:translateY(-2px)}
+.dayo .d{font-family:var(--serif);color:var(--navy);font-size:22px}
+.dayo .dt{font-size:12px;color:var(--mute);letter-spacing:.05em}
+.dayo .th{font-size:14px;margin-top:6px;font-weight:600;line-height:1.45}
+.dayo .sl{font-size:12.5px;color:var(--mute);margin-top:6px}
+.dayo .sl:before{content:"夜宿 · ";color:var(--gold)}
+
+/* DAY CARDS */
+.daybar{position:sticky;top:54px;z-index:40;background:rgba(251,250,247,.95);padding:8px 0;border-bottom:1px solid var(--line);display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding-left:20px;padding-right:20px}
+.daybar::-webkit-scrollbar{display:none}
+.daybar a{flex:none;font-size:14px;text-decoration:none;border:1px solid var(--line);background:#fff;padding:4px 14px;border-radius:99px;color:var(--navy)}
+.daybar a.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+article.day{scroll-margin-top:112px;margin:36px 0 54px;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.dayhead{display:grid;grid-template-columns:1fr 1.05fr;min-height:260px}
+.dayhead .l{background:var(--navy);color:#fff;padding:30px 30px 26px;display:flex;flex-direction:column;justify-content:flex-end}
+.dayhead .l .no{font-family:var(--serif);font-size:15px;letter-spacing:.3em;color:#e4cda6}
+.dayhead .l h3{color:#fff;font-size:clamp(24px,3.4vw,34px);margin:6px 0 8px}
+.dayhead .l p{color:#dfe8ee;font-size:15px;margin:0}
+.dayhead .l .dd{margin-top:14px;font-size:13px;letter-spacing:.08em;color:#e4cda6}
+.dayhead figure.ph{border-radius:0;aspect-ratio:auto;height:100%;min-height:240px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:14px 26px;background:var(--ice);border-bottom:1px solid var(--line);font-size:14px}
+.chips .c{background:#fff;border:1px solid #cfdde5;border-radius:99px;padding:2px 12px;color:var(--navy)}
+.chips .ar{color:var(--gold)}
+.chips .sleep{margin-left:auto;color:var(--mute)}
+.daybody{display:grid;grid-template-columns:1.55fr 1fr;gap:0}
+.tl{padding:22px 26px;border-right:1px solid var(--line)}
+.tl h4,.aside h4{font-size:13px;letter-spacing:.25em;color:var(--gold);margin-bottom:10px;font-family:var(--sans);font-weight:600}
+.ev{display:grid;grid-template-columns:104px 1fr;gap:0 14px;padding:11px 0;border-top:1px dashed var(--line);position:relative}
+.ev:first-of-type{border-top:0}
+.ev .t{font-family:var(--serif);color:var(--navy);font-weight:700;font-size:15px;line-height:1.5}
+.ev .b b{display:block;color:var(--navy);font-weight:600}
+.ev .b span{display:block;font-size:14.5px;color:#3a4953}
+.ev.mv .b b:before{content:"↦ ";color:var(--gold)}
+.aside{padding:22px 24px;background:#fcfbf8}
+.aside section{margin-bottom:20px}
+.aside p,.aside li{font-size:14.5px}
+details.planb{border:1px solid #e2c7b3;background:#fff7f1;border-radius:5px;padding:8px 14px;margin-top:6px}
+details.planb summary{cursor:pointer;font-weight:600;color:var(--warn)}
+details.planb ul{margin:.4em 0 .2em}
+
+/* TABLES */
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:760px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--navy);color:#fff;font-weight:500;letter-spacing:.06em;font-size:13.5px;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;white-space:nowrap}
+tr.total td{background:var(--ice);font-weight:700;color:var(--navy)}
+tr.sub td{background:#f6f9fb}
+
+/* HOTELS */
+.hotel{display:grid;grid-template-columns:.9fr 1.3fr;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:0 0 22px}
+.hotel figure.ph{border-radius:0;aspect-ratio:auto;height:100%;min-height:260px}
+.hotel .hb{padding:22px 26px}
+.hotel .area{font-size:12px;letter-spacing:.3em;color:var(--gold)}
+.hotel h3{font-size:22px;margin:4px 0 8px}
+.hotel .pick{display:inline-block;font-size:12px;background:var(--navy);color:#fff;padding:2px 9px;border-radius:3px;margin-left:8px;letter-spacing:.1em;vertical-align:3px;font-family:var(--sans);font-weight:400}
+.areah{margin:34px 0 14px;font-size:24px;display:flex;align-items:center;gap:12px}
+.areah small{font-size:13px;color:var(--mute);font-family:var(--sans)}
+
+/* SPOTS / FOOD */
+.spot{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.spot figure.ph{border-radius:0;aspect-ratio:16/9}
+.spot .sb{padding:16px 20px 18px;flex:1}
+.spot h3{font-size:19px}
+.spot .pri{float:right;font-size:12px;border:1px solid var(--gold);color:#8a6a3d;border-radius:99px;padding:1px 10px}
+.spot .pri.p1{background:var(--gold);color:#fff}
+.spot dl{margin:8px 0 0;display:grid;grid-template-columns:auto 1fr;gap:3px 12px;font-size:14.2px}
+.spot dt{color:var(--mute);white-space:nowrap}.spot dd{margin:0}
+.area-t{font-size:20px;margin:36px 0 14px;padding-left:12px;border-left:3px solid var(--gold)}
+
+/* CHECKLIST */
+.ck{list-style:none;padding:0;margin:0}
+.ck li{border-top:1px dashed var(--line)}
+.ck li:first-child{border-top:0}
+.ck label{display:flex;gap:10px;padding:7px 0;cursor:pointer;font-size:15px;align-items:flex-start}
+.ck input{margin-top:6px;width:18px;height:18px;accent-color:var(--navy);flex:none}
+.ck input:checked + span{color:#8b98a2;text-decoration:line-through}
+.progress{height:6px;background:var(--ice);border-radius:9px;overflow:hidden;margin:8px 0 22px}
+.progress i{display:block;height:100%;background:var(--gold);width:0;transition:width .3s}
+.ctrl{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0 18px}
+.ctrl input[type=number]{width:90px;padding:6px 8px;border:1px solid var(--line);border-radius:4px;font-size:15px}
+button.btn{font:inherit;font-size:14px;padding:6px 14px;border:1px solid var(--navy);background:#fff;color:var(--navy);border-radius:4px;cursor:pointer}
+button.btn:hover{background:var(--navy);color:#fff}
+
+/* BACK TOP + FOOTER */
+#top{position:fixed;right:18px;bottom:18px;z-index:60;width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);background:var(--navy);color:#fff;font-size:18px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s}
+#top.show{opacity:1;pointer-events:auto}
+footer{background:var(--navy2);color:#c8d4dc;margin-top:80px;padding:44px 0;font-size:14px}
+footer a{color:#e4cda6}
+footer h4{color:#fff;font-size:18px;margin-bottom:8px}
+.srcs{columns:2;column-gap:36px;font-size:14px}
+.srcs li{break-inside:avoid;margin-bottom:6px}
+
+/* RESPONSIVE */
+@media (max-width:980px){
+  .g3,.g4{grid-template-columns:repeat(2,1fr)}
+  .dayo{grid-template-columns:repeat(4,1fr)}
+  .daybody,.dayhead,.hotel{grid-template-columns:1fr}
+  .tl{border-right:0;border-bottom:1px solid var(--line)}
+  .dayhead figure.ph,.hotel figure.ph{min-height:210px;aspect-ratio:16/9;height:auto}
+  .srcs{columns:1}
+}
+@media (max-width:640px){
+  body{font-size:15.5px}
+  .wrap{padding:0 16px}
+  .g2,.g3,.g4{grid-template-columns:1fr}
+  .dayo{grid-template-columns:repeat(2,1fr)}
+  section.sec{padding-top:58px}
+  .sec-h .en{display:none}
+  .ev{grid-template-columns:78px 1fr;gap:0 10px}
+  .tl,.aside{padding:18px 16px}
+  .chips{padding:12px 16px}
+  .chips .sleep{margin-left:0;flex-basis:100%}
+  .dayhead .l{padding:24px 20px}
+  .hotel .hb{padding:18px 18px}
+  .daybar{margin:0 -16px;padding-left:16px;padding-right:16px}
+  #nav .brand{display:none}
+  .cover .scroll{display:none}
+}
+
+/* PRINT */
+@media print{
+  html{scroll-behavior:auto}
+  body{font-size:11.5px;background:#fff}
+  #nav,#top,.daybar,.ctrl button,.scroll{display:none!important}
+  .wrap{max-width:none;padding:0 6mm}
+  .cover{min-height:auto;height:230mm;page-break-after:always}
+  section.sec{padding-top:18px;page-break-before:auto}
+  article.day,.hotel,.spot,.card,.mapbox{break-inside:avoid-page}
+  article.day{page-break-before:always;margin-top:0}
+  details.planb{display:block}
+  details.planb > *{display:block}
+  .tablewrap{overflow:visible}
+  table{min-width:0;font-size:10.5px}
+  a{text-decoration:none;color:inherit}
+  footer{background:#fff;color:#333}
+  footer a,footer h4{color:#17324D}
+}
+</style>
+</head>
+<body>
+
+<header id="nav">
+  <div class="in">
+    <span class="brand">HOKKAIDO · 冬</span>
+    <ul id="navlist"></ul>
+  </div>
+</header>
+
+<!-- ============ COVER ============ -->
+<div class="cover" id="cover" role="img" aria-label="北海道冬夜：雪原、远山与札幌电视塔灯光的示意插画">
+  <div class="bg" id="coverbg"></div>
+  <div class="txt">
+    <div class="eyebrow">Winter Journal · 2026</div>
+    <h1>北海道冬日双人旅行手册</h1>
+    <div class="sub">HOKKAIDO WINTER ESCAPE</div>
+    <div class="rule"></div>
+    <div class="meta">
+      <div><span>Dates</span><b>2026.12.16 (三) – 12.22 (二)</b></div>
+      <div><span>Duration</span><b>7 天 6 晚</b></div>
+      <div><span>Travellers</span><b>2 人 · 情侣</b></div>
+      <div><span>From</span><b>北京 Beijing</b></div>
+      <div><span>Route</span><b>札幌 · 小樽 · 登别 · 洞爷湖</b></div>
+    </div>
+  </div>
+  <div class="scroll">SCROLL</div>
+</div>
+
+<main>
+<noscript><div class="wrap"><p class="note warn">本手册由内嵌脚本渲染内容，请启用 JavaScript 后查看。</p></div></noscript>
+
+<!-- ============ 02 OVERVIEW ============ -->
+<section class="sec" id="overview"><div class="wrap">
+  <div class="sec-h"><span class="no">02</span><h2>旅行概览与路线</h2><span class="en">Overview &amp; Route</span></div>
+  <p class="lead">这是一趟“慢”的冬季旅行：札幌三晚做城市灯光与小樽，中间两晚各住一家真正值得入住的温泉旅馆（登别、洞爷湖），最后一晚回札幌收尾。全程只换三次住处，重行李留在札幌酒店。</p>
+  <div class="legend" id="legend1"></div>
+
+  <div class="grid g2" style="margin-top:22px;align-items:start">
+    <div class="mapbox"><div id="routemap"></div>
+      <div class="legendrow" id="maplegend"></div>
+    </div>
+    <div>
+      <div class="card ice">
+        <h3>日期核对</h3>
+        <dl class="kv" id="datecheck"></dl>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <h3>为什么是这条路线</h3>
+        <ul class="clean" id="whyroute"></ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid g3" style="margin-top:22px" id="assump"></div>
+</div></section>
+
+<!-- ============ 03 DAY OVERVIEW ============ -->
+<section class="sec" id="days"><div class="wrap">
+  <div class="sec-h"><span class="no">03</span><h2>七天行程总览</h2><span class="en">At a Glance</span></div>
+  <p class="lead">点击任意一天，直接跳到详细时间轴。时间均为“可执行的大致安排”，实际请按航班与当天列车运行情况平移。</p>
+  <div class="dayo" id="dayo"></div>
+</div></section>
+
+<!-- ============ 04 DAILY ============ -->
+<section class="sec" id="daily"><div class="wrap">
+  <div class="sec-h"><span class="no">04</span><h2>每日详细行程</h2><span class="en">Day by Day</span></div>
+  <div class="daybar" id="daybar"></div>
+  <div id="dailylist"></div>
+</div></section>
+
+<!-- ============ 05 HOTELS ============ -->
+<section class="sec" id="hotels"><div class="wrap">
+  <div class="sec-h"><span class="no">05</span><h2>酒店精选</h2><span class="en">Where to Stay</span></div>
+  <p class="lead">札幌选“离灯饰最近、方便换车”的城市酒店；登别与洞爷湖则把“入住本身”当作行程的一部分。房价随日期和房型波动很大，下表中的价格只写了能找到来源的参考值，其余均为预算估算，请以官网实时价格为准。</p>
+  <div id="hotellist"></div>
+</div></section>
+
+<!-- ============ 06 TRANSPORT ============ -->
+<section class="sec" id="transport"><div class="wrap">
+  <div class="sec-h"><span class="no">06</span><h2>交通攻略</h2><span class="en">Getting Around</span></div>
+  <p class="lead">全程以 JR 与长途巴士为主，不自驾。冬季暴雪与路面结冰会让巴士晚点、JR 临时停运，所以每次跨城移动都按“多留 60–90 分钟”来排。</p>
+  <div class="note warn" id="rail-alert"></div>
+  <h3 class="area-t">交通对照表</h3>
+  <div class="tablewrap"><table id="transtable"></table></div>
+  <div class="grid g2" style="margin-top:22px" id="transnotes"></div>
+</div></section>
+
+<!-- ============ 07 SPOTS ============ -->
+<section class="sec" id="spots"><div class="wrap">
+  <div class="sec-h"><span class="no">07</span><h2>景点与体验指南</h2><span class="en">Sights &amp; Experiences</span></div>
+  <p class="lead">优先级：<b>★必去</b>＝本次行程核心；<b>推荐</b>＝顺路值得；<b>可选</b>＝时间/天气允许再去。图片位若显示为插画，说明该图无法确认可安全嵌入，请点击“官方图片”链接查看实景。</p>
+  <div id="spotlist"></div>
+</div></section>
+
+<!-- ============ 08 FOOD ============ -->
+<section class="sec" id="food"><div class="wrap">
+  <div class="sec-h"><span class="no">08</span><h2>美食地图</h2><span class="en">Eat Well</span></div>
+  <p class="lead">“具体店铺”是我在公开页面中找到了地址或营业时间依据的店；“品类建议”只给选择方向，不替你编造店铺信息。热门店冬季周末常需排队，晚餐建议预约或避开 18:00–19:30。</p>
+  <h3 class="area-t">具体店铺</h3>
+  <div class="tablewrap"><table id="foodtable"></table></div>
+  <h3 class="area-t">品类建议</h3>
+  <div class="grid g3" id="foodcats"></div>
+</div></section>
+
+<!-- ============ 09 BUDGET ============ -->
+<section class="sec" id="budget"><div class="wrap">
+  <div class="sec-h"><span class="no">09</span><h2>双人旅行预算</h2><span class="en">Budget for Two</span></div>
+  <p class="lead">以下全部为<b>估算</b>（机票与房价没有实时报价），用于判断三档方案的量级。你可以修改汇率，表格会自动重算。每档的假设写在表下。</p>
+  <div class="ctrl">
+    <label>汇率：100 日元 ≈ <input type="number" id="rate" value="4.7" min="2" max="9" step="0.1"> 元人民币</label>
+    <button class="btn" id="rateReset">恢复默认 4.7</button>
+    <span class="tag t-est">汇率为假设值，请按出发前实际汇率调整</span>
+  </div>
+  <div class="tablewrap"><table id="budtable"></table></div>
+  <div class="grid g3" style="margin-top:22px" id="budnotes"></div>
+  <div class="note" id="budsum"></div>
+</div></section>
+
+<!-- ============ 10 WINTER NOTES ============ -->
+<section class="sec" id="notes"><div class="wrap">
+  <div class="sec-h"><span class="no">10</span><h2>冬季出行注意事项</h2><span class="en">Winter Essentials</span></div>
+  <div class="grid g2" id="notegrid" style="margin-top:20px"></div>
+</div></section>
+
+<!-- ============ 11 PACKING ============ -->
+<section class="sec" id="packing"><div class="wrap">
+  <div class="sec-h"><span class="no">11</span><h2>行李准备清单</h2><span class="en">Packing List</span></div>
+  <p class="lead">勾选状态保存在当前浏览器中（刷新不丢失）。</p>
+  <div class="ctrl"><div style="flex:1;min-width:200px"><div class="progress"><i id="pbar"></i></div></div><span id="pcount" style="font-size:14px;color:var(--mute)"></span><button class="btn" id="ckreset">全部清除</button></div>
+  <div class="grid g3" id="packgrid"></div>
+</div></section>
+
+<!-- ============ 12 LINKS ============ -->
+<section class="sec" id="links"><div class="wrap">
+  <div class="sec-h"><span class="no">12</span><h2>官方网站与实用链接</h2><span class="en">Sources &amp; Links</span></div>
+  <p class="lead">下列链接是本手册数据的来源或出发前复核入口。第三方页面（媒体、比价、聚合站）会在名称后注明。</p>
+  <div class="grid g2" id="linkgrid"></div>
+</div></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h4>关于这份手册</h4>
+    <p>信息检索截止：2026年11月15日。列车时刻、价格、营业时间、活动日期都可能调整，凡标注“待确认”的内容请在出发前一周与出发当天早晨再次核对。图片仅在可确认来源时嵌入，其余为插画示意；点击图下链接可查看来源。</p>
+    <p>本手册为个人旅行规划用途，不构成预订凭证。</p>
+  </div>
+</footer>
+<button id="top" aria-label="返回顶部">↑</button>
+
+<script>
+(function(){
+"use strict";
+
+/* ---------- helpers ---------- */
+const f = s => String(s)
+  .replace(/\[\[(.+?)\|(.+?)\]\]/g,'<a href="$2" target="_blank" rel="noopener">$1</a>')
+  .replace(/\{\{!\}\}/g,'<span class="tag t-chk">待确认</span>')
+  .replace(/\{\{e\}\}/g,'<span class="tag t-est">估算</span>')
+  .replace(/\{\{v\}\}/g,'<span class="tag t-ok">已核</span>');
+const $ = id => document.getElementById(id);
+let uid = 0;
+
+/* ---------- source URLs ---------- */
+const U = {
+  wi:'https://www.visit-hokkaido.jp/cn/event/detail_11003.html',
+  wio:'http://white-illumination.jp/zh-tw/',
+  munich:'https://www.sapporo.travel/white-illumination/event/munich/',
+  sapTrans:'https://www.sapporo.travel/zh/info/about/transportation/',
+  jrAir:'https://www.jrhokkaido.co.jp/global/cn/travel/airport.html',
+  jr:'https://www.jrhokkaido.co.jp/global/',
+  jrOps:'https://www.jrhokkaido.co.jp/',
+  donan:'https://www.donanbus.co.jp/',
+  intercity:'https://www.visit-hokkaido.jp/access/in_hokkaido_1_7_5.html',
+  muroran:'https://news.yahoo.co.jp/articles/786af4600eed2055c9bd460af30facfff2ccda12',
+  hokutoDelay:'https://news.yahoo.co.jp/expert/articles/e1d59183b761c6ee5403a34e9a8bdc62b84cc2de',
+  flightCTS:'https://www.airportoverview.com/routes/CTS/PEK',
+  flightNW:'https://www.aeroroutes.com/eng/260803-cnnw26jp',
+  nobSpa:'https://noboribetsu-spa.jp/',
+  jigoku:'https://www.visit-hokkaido.jp/spot/detail_10157.html',
+  taki:'https://takimotokan.co.jp/en/',
+  takiList:'https://www.gltjp.com/ja/directory/item/14709/',
+  grandJalan:'https://www.jalan.net/yad331184/',
+  grandList:'https://www.gltjp.com/ja/directory/item/16775/',
+  windsorKnt:'https://yado.knt.co.jp/st/S010257/',
+  windsorList:'https://www.gltjp.com/ja/directory/item/16752/',
+  manse:'https://www.manseikaku-hotels.co.jp/eng',
+  manseList:'https://www.gltjp.com/ja/directory/item/16753/',
+  royal:'https://royalparkhotels.co.jp/en/canvas/sapporoodoripark',
+  nikko:'https://www.myboutiquehotel.com/en/boutique-hotels-sapporo/jr-tower-hotel-nikko-sapporo.html',
+  moiwa:'https://moiwa.sapporo-dc.co.jp/',
+  tv:'https://www.sapporo.travel/en/find/sightseeing/sapporo_tv_tower/',
+  fireworks:'https://www.laketoya.com/event/fuyuhanabi/',
+  fwVH:'https://www.visit-hokkaido.jp/event/detail_11036.html',
+  kita:'https://www.visit-hokkaido.jp/spot/detail_10037.html',
+  music:'https://www.visit-hokkaido.jp/spot/detail_10110.html',
+  kitaNavi:'https://www.navitime.co.jp/category/0211/01203/',
+  snowlight:'https://www.japan.travel/en/spot/1853/',
+  garaku:'https://www.mapple.net/original/456166/',
+  daruma:'https://icotto.jp/restaurants/567',
+  darumaBlog:'https://johnny88.jp/daruma-sapporo/',
+  toyaGuide:'https://www.magical-trip.com/media/lake-toya-toyako-complete-guide-2026-hot-springs-mt-usu-volcano-best-things-to-do-in-hokkaido/',
+  takiSnow:'https://takimotokan.co.jp/en/?p=10320',
+  hokkaidoLove:'https://www.visit-hokkaido.jp/cn/',
+  bus:'https://mb.jorudan.co.jp/os/bexp/line/2045/',
+  gtp:'https://www.gutabi.jp/event/detail/3432',
+  nap:'https://www.nap-camp.com/mag/spot/91503',
+  toyaBus:'https://mb.jorudan.co.jp/os/bus/0109/stop/2067.html',
+  rawjpn:'https://rawjpn.com/articles/munich-christmas-market-in-sapporo',
+  trip:'https://tw.trip.com/moments/detail/sapporo-1878-155955011/',
+  commonsTV:'https://commons.wikimedia.org/wiki/File:Sapporo_TV_Tower_in_the_snow.jpg',
+  commonsOdori:'https://commons.wikimedia.org/wiki/File:Odori_Park_Sapporo.JPG',
+  commonsTV1:'https://commons.wikimedia.org/wiki/File:Sapporo_television_tower_01.jpg'
+};
+const IMG = {
+  tvSnow:'https://commons.wikimedia.org/wiki/Special:FilePath/Sapporo_TV_Tower_in_the_snow.jpg?width=1000',
+  odori:'https://commons.wikimedia.org/wiki/Special:FilePath/Odori_Park_Sapporo.JPG?width=1200',
+  tv1:'https://commons.wikimedia.org/wiki/Special:FilePath/Sapporo_television_tower_01.jpg?width=1000'
+};
+
+/* ---------- procedural illustration (offline, always readable) ---------- */
+function rnd(seed){let s=seed;return()=>{s=(s*9301+49297)%233280;return s/233280}}
+function art(kind,label,seed){
+  const id='a'+(++uid), r=rnd(seed||uid*7+3);
+  const skies={
+    sapporo:['#0d1f33','#2b4a6b','#c9a46a'], otaru:['#13283f','#35557a','#d8b57e'],
+    noboribetsu:['#1b2f45','#5d7589','#d9c3a0'], toya:['#10243b','#3e6285','#e2c79b'],
+    onsen:['#142a40','#486a88','#d7bb8b'], food:['#1a2d42','#4b6580','#d8bd90'],
+    hero:['#0a1a2c','#1f4062','#d9b983'], hotel:['#13293f','#3f6283','#dcc08f']
+  }[kind]||['#13283f','#3a5a7c','#d8b57e'];
+  let o=`<svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${label||''}" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="${id}s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${skies[0]}"/><stop offset=".68" stop-color="${skies[1]}"/><stop offset="1" stop-color="${skies[2]}"/></linearGradient>
+<linearGradient id="${id}w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a3556"/><stop offset="1" stop-color="#0f2238"/></linearGradient></defs>
+<rect width="800" height="500" fill="url(#${id}s)"/>`;
+  for(let i=0;i<45;i++){o+=`<circle cx="${r()*800}" cy="${r()*220}" r="${.5+r()*1.2}" fill="#fff" opacity="${.3+r()*.6}"/>`}
+  if(kind==='hero'||kind==='sapporo'||kind==='toya'){o+=`<circle cx="620" cy="90" r="30" fill="#f6efd8" opacity=".92"/><circle cx="632" cy="84" r="27" fill="${skies[0]}" opacity=".0"/>`}
+  // far mountains
+  o+=`<path d="M0 330 L90 262 L170 315 L260 235 L360 318 L450 258 L560 330 L650 268 L730 318 L800 280 L800 500 L0 500Z" fill="#dfe9f0" opacity=".30"/>`;
+  o+=`<path d="M0 360 L120 300 L210 350 L330 290 L440 356 L560 306 L690 360 L800 320 L800 500 L0 500Z" fill="#eaf3f7" opacity=".42"/>`;
+  if(kind==='toya'){
+    o+=`<path d="M470 330 L585 150 L600 150 L720 330Z" fill="#f2f7fa" opacity=".95"/><path d="M585 150 L600 150 L640 215 L548 215Z" fill="#fff"/>`;
+    o+=`<rect x="0" y="330" width="800" height="110" fill="url(#${id}w)"/>`;
+    o+=`<ellipse cx="300" cy="352" rx="70" ry="14" fill="#2c4a6b"/><ellipse cx="300" cy="346" rx="48" ry="12" fill="#e8f0f5" opacity=".9"/>`;
+    for(let i=0;i<18;i++){o+=`<rect x="${60+i*38}" y="${415+(i%3)*4}" width="22" height="2" fill="#f0d9a8" opacity=".7"/>`}
+    o+=`<path d="M0 438 Q200 420 400 440 T800 430 L800 500 L0 500Z" fill="#f4f8fa"/>`;
+    for(let i=0;i<10;i++){o+=`<rect x="${40+i*30}" y="${446+r()*8}" width="11" height="14" fill="#2a3f58"/><rect x="${43+i*30}" y="${450}" width="5" height="5" fill="#f2cf8e"/>`}
+  } else if(kind==='sapporo'||kind==='hero'){
+    o+=`<path d="M0 395 Q200 375 400 392 T800 385 L800 500 L0 500Z" fill="#f4f8fa"/>`;
+    // tower
+    o+=`<path d="M392 118 L408 118 L412 335 L388 335Z" fill="#1a2d44"/><rect x="380" y="190" width="40" height="22" fill="#26405d"/><rect x="384" y="194" width="32" height="14" fill="#f2cf8e"/><path d="M399 60 L401 60 L402 118 L398 118Z" fill="#c9d3dc"/><circle cx="400" cy="58" r="3" fill="#f2cf8e"/>`;
+    o+=`<path d="M300 400 H500" stroke="#f2cf8e" stroke-width="2" opacity=".6"/>`;
+    for(let i=0;i<46;i++){const x=40+i*16.3,y=392+(i%4)*6;o+=`<circle cx="${x}" cy="${y}" r="2.3" fill="${i%5? '#f7dca0':'#ffffff'}" opacity=".9"/>`}
+    for(let i=0;i<9;i++){const x=70+i*84;o+=`<path d="M${x} 392 L${x-14} 440 H${x+14}Z" fill="#183049"/><circle cx="${x-4}" cy="418" r="2" fill="#f7dca0"/><circle cx="${x+5}" cy="430" r="2" fill="#f7dca0"/><circle cx="${x}" cy="406" r="2" fill="#fff"/>`}
+  } else if(kind==='otaru'){
+    o+=`<rect x="0" y="390" width="800" height="50" fill="url(#${id}w)"/>`;
+    for(let i=0;i<5;i++){const x=20+i*160,h=70+r()*40;o+=`<rect x="${x}" y="${330-h+40}" width="130" height="${h+20}" fill="#2b3c52"/><path d="M${x-4} ${330-h+40} L${x+65} ${330-h+10} L${x+134} ${330-h+40}Z" fill="#f4f8fa"/>`;for(let j=0;j<3;j++){o+=`<rect x="${x+16+j*38}" y="${340-h+60}" width="14" height="20" fill="#f2cf8e" opacity=".92"/>`}}
+    o+=`<rect x="0" y="372" width="800" height="22" fill="#f4f8fa"/>`;
+    for(let i=0;i<6;i++){const x=70+i*130;o+=`<rect x="${x}" y="318" width="3" height="56" fill="#13202f"/><circle cx="${x+1.5}" cy="316" r="6" fill="#ffe3a8"/><rect x="${x-6}" y="396" width="14" height="38" fill="#ffe3a8" opacity=".28"/>`}
+    o+=`<path d="M0 452 Q200 440 400 454 T800 448 L800 500 L0 500Z" fill="#f4f8fa"/>`;
+  } else if(kind==='noboribetsu'||kind==='onsen'||kind==='hotel'){
+    o+=`<path d="M0 370 L110 310 L220 360 L350 280 L470 350 L600 300 L730 360 L800 330 L800 500 L0 500Z" fill="#c8d0d6"/><path d="M0 410 Q160 380 330 405 T640 395 T800 410 L800 500 L0 500Z" fill="#f4f8fa"/>`;
+    for(let i=0;i<7;i++){const x=120+i*95+r()*30;o+=`<path d="M${x} 400 C${x-30} 340 ${x+40} 300 ${x} 240 C${x-25} 190 ${x+35} 160 ${x+5} 110" stroke="#ffffff" stroke-width="${12+r()*10}" stroke-linecap="round" fill="none" opacity="${.22+r()*.22}"/>`}
+    if(kind!=='noboribetsu'){o+=`<rect x="300" y="360" width="200" height="70" fill="#2a1f1a"/><path d="M285 362 L400 318 L515 362Z" fill="#3b2c24"/><rect x="320" y="382" width="26" height="30" fill="#ffd89a"/><rect x="374" y="382" width="26" height="30" fill="#ffd89a"/><rect x="428" y="382" width="26" height="30" fill="#ffd89a"/><rect x="470" y="382" width="14" height="30" fill="#ffd89a" opacity=".8"/>`}
+  } else if(kind==='food'){
+    o+=`<rect x="0" y="360" width="800" height="140" fill="#2a1f1a"/><ellipse cx="400" cy="400" rx="190" ry="34" fill="#00000040"/><path d="M230 330 H570 C570 410 500 440 400 440 C300 440 230 410 230 330Z" fill="#f3eee4"/><path d="M230 330 H570" stroke="#BD9560" stroke-width="5"/><ellipse cx="400" cy="330" rx="170" ry="18" fill="#c4833e"/>`;
+    for(let i=0;i<4;i++){const x=340+i*40;o+=`<path d="M${x} 300 C${x-20} 260 ${x+20} 230 ${x} 190" stroke="#fff" stroke-width="10" stroke-linecap="round" fill="none" opacity=".28"/>`}
+  }
+  for(let i=0;i<60;i++){o+=`<circle cx="${r()*800}" cy="${r()*500}" r="${1+r()*2.2}" fill="#fff" opacity="${.35+r()*.5}"/>`}
+  return o+'</svg>';
+}
+function fig(kind,alt,opt){
+  opt=opt||{};
+  const img=opt.src?`<img src="${opt.src}" alt="${alt}" loading="lazy" referrerpolicy="no-referrer" onload="this.parentNode.classList.add('has')" onerror="this.remove()">`:'';
+  const cap=(opt.credit?opt.credit:'')+(opt.official?` <span class="artnote">插画示意 · </span>[[查看官方图片|${opt.official}]]`:'<span class="artnote"> 插画示意</span>');
+  return `<figure class="ph ${opt.cls||''}">${art(kind,alt,opt.seed)}${img}<figcaption>${f(cap)}</figcaption></figure>`;
+}
+
+/* ---------- cover ---------- */
+$('coverbg').innerHTML = art('hero','北海道冬夜插画',11).replace('<svg ','<svg style="position:absolute;inset:0;width:100%;height:100%" ');
+
+/* ---------- nav ---------- */
+const NAV=[['overview','概览'],['days','总览'],['daily','每日行程'],['hotels','酒店'],['transport','交通'],['spots','景点'],['food','美食'],['budget','预算'],['notes','冬季提醒'],['packing','行李'],['links','来源']];
+$('navlist').innerHTML=NAV.map(n=>`<li><a href="#${n[0]}" data-s="${n[0]}">${n[1]}</a></li>`).join('');
+
+/* ---------- 02 overview ---------- */
+$('legend1').innerHTML=f('标记说明：{{v}} 有公开来源可核对　{{e}} 估算/经验值　{{!}} 出发前必须再次确认');
+$('datecheck').innerHTML=[
+['出发','2026-12-16 周三（北京 → 新千岁）'],['返程','2026-12-22 周二（新千岁 → 北京）'],
+['天数','D1–D7 共 7 天；住宿 6 晚'],
+['住宿夜数','札幌 3 晚（12/16、17、18）→ 登别 1 晚（12/19 周六）→ 洞爷湖 1 晚（12/20 周日）→ 札幌 1 晚（12/21）'],
+['日出日落','札幌 12 月中旬日出约 07:00、日落约 16:00，白天只有约 9 小时 '+'{{e}}'],
+['气温','札幌常在 -6°C 至 +1°C 间 {{e}}；洞爷湖周边可低至约 -10°C [[来源|'+U.toyaGuide+']]'],
+['活动匹配','札幌白色灯饰大通会场 11/20–12/25、站前通至 2027/2/11；慕尼黑圣诞市集 11/20–12/25 11:00–21:00 → 本次日期全部覆盖 {{v}}'],
+['不在本次日期','小樽雪灯之路（2月）、洞爷湖冬季花火（2026年为2/3–2/12）、札幌雪祭（2月）—— 12 月<b>看不到</b>']
+].map(r=>`<dt>${r[0]}</dt><dd>${f(r[1])}</dd>`).join('');
+$('whyroute').innerHTML=[
+'<b>札幌分 3+1 晚住</b>：12 月 16–25 日是大通灯饰与圣诞市集的有效期，且札幌是全程交通枢纽；中间两晚放去温泉，重行李留酒店。',
+'<b>小樽放在 D3 当天往返</b>：札幌—小樽 JR 约 30–40 分钟，早去晚回，不必搬行李；12 月 16 点前后日落，运河“蓝调+煤气灯”正好赶在返程前。',
+'<b>登别→洞爷湖</b>：两处都属支笏洞爷国立公园，铁路+巴士即可串联；比“札幌直奔洞爷湖”多一次温泉体验，少一天赶路。',
+'<b>先登别、后洞爷湖，再回札幌</b>：洞爷湖→札幌有直达巴士（约 2 小时 40 分，需预约），最后一天不必再换乘。',
+'<b>放弃的选项</b>：旭川/美瑛、函馆、二世谷—距离或换乘过多，会把轻松度假变成赶路。'
+].map(x=>`<li>${x}</li>`).join('');
+$('assump').innerHTML=[
+['日期假设',['出发 12/16（周三）、返程 12/22（周二）；若实际航班不同，只需整体平移 D1/D7，其余天数不受影响。','D1 按“午后落地”设计；若晚间才到，D1 只保留“入住 + 圣诞市集晚餐”（市集到 21:00）。']],
+['航班说明',['北京—新千岁直飞：公开资料显示目前仅国航运营且班次稀少（曾为每周约 3 班），冬季班表常调整 {{!}} [[航线资料|'+U.flightCTS+']]','若无合适直飞，可上海/大连/东京中转；上海—新千岁 2026 冬季班次已增加至每周 4 班 [[来源|'+U.flightNW+']]。未能获取实时票价，预算中机票为估算。']],
+['出发前必须确认',['国航/其他航司 12/16、12/22 实际航班时刻与票价','JR 北斗/すずらん 12/19、12/20 时刻与座席','道南巴士 登别温泉、洞爷湖→札幌 班次并预约','各酒店房态、早晚餐、接驳车、客房私汤','签证与入境手续（以日本驻华使领馆及 Visit Japan Web 最新要求为准）']]
+].map(a=>`<div class="card"><h3>${a[0]}</h3><ul class="clean">${a[1].map(x=>`<li>${f(x)}</li>`).join('')}</ul></div>`).join('');
+
+/* route map */
+(function(){
+  const P={cts:[647,304],sap:[493,196],ota:[330,144],nob:[400,420],toy:[246,392]};
+  const m=`<svg viewBox="0 0 800 540" role="img" aria-label="北海道行程示意路线图：新千岁机场、札幌、小樽、登别、洞爷湖的相对位置与行程顺序" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="540" fill="#EAF3F7"/>
+  <path d="M60 210 L120 130 L250 96 L330 124 L392 88 L480 70 L760 66 L760 250 L735 330 L650 384 L560 410 L470 438 L420 458 L382 440 L330 470 L270 452 L200 442 L120 404 L80 334Z" fill="#FBFAF7" stroke="#b8c9d3" stroke-width="1.5"/>
+  <ellipse cx="258" cy="372" rx="34" ry="26" fill="#bcd5e4" stroke="#8fb3c8"/>
+  <text x="70" y="70" fill="#7a8d9a" font-size="14" letter-spacing="3">日本海 · 石狩湾</text>
+  <text x="300" y="506" fill="#7a8d9a" font-size="14" letter-spacing="3">内浦湾（噴火湾）</text>
+  <text x="640" y="470" fill="#7a8d9a" font-size="14" letter-spacing="3">太平洋</text>
+  <text x="560" y="140" fill="#9fb0bb" font-size="12" letter-spacing="2">北海道（示意，非精确地图）</text>
+  <g fill="none" stroke-linecap="round">
+    <path d="M647 304 Q585 232 493 196" stroke="#17324D" stroke-width="3"/>
+    <path d="M493 196 Q420 150 330 144" stroke="#17324D" stroke-width="3" stroke-dasharray="2 7"/>
+    <path d="M493 196 Q470 330 400 420" stroke="#BD9560" stroke-width="3.5"/>
+    <path d="M400 420 Q320 440 246 392" stroke="#BD9560" stroke-width="3.5"/>
+    <path d="M246 392 Q330 300 493 196" stroke="#BD9560" stroke-width="3.5" stroke-dasharray="9 7"/>
+    <path d="M493 196 Q585 232 647 304" stroke="#17324D" stroke-width="2" stroke-dasharray="3 6" opacity=".55"/>
+  </g>
+  ${[['cts','新千岁机场 CTS','D1 抵 / D7 离',14,22,'✈'],['sap','札幌 Sapporo','D1–D3 · D6–D7 住',-8,-16,'1'],['ota','小樽 Otaru','D3 当天往返',-18,-16,'2'],['nob','登别 Noboribetsu','D4 住',16,6,'3'],['toy','洞爷湖 Lake Toya','D5 住',-16,34,'4']]
+  .map(p=>{const [x,y]=P[p[0]];const anc=p[3]<0?'end':'start';return `<circle cx="${x}" cy="${y}" r="13" fill="#17324D" stroke="#BD9560" stroke-width="2.5"/><text x="${x}" y="${y+5}" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">${p[5]}</text><text x="${x+p[3]}" y="${y+p[4]}" text-anchor="${anc}" font-size="15" font-weight="700" fill="#17324D">${p[1]}</text><text x="${x+p[3]}" y="${y+p[4]+16}" text-anchor="${anc}" font-size="12.5" fill="#5d6b76">${p[2]}</text>`}).join('')}
+  <g font-size="12.5" fill="#24313B">
+    <text x="555" y="234" transform="rotate(-38 555 234)">JR 快速Airport 约33–37分</text>
+    <text x="378" y="152" transform="rotate(-8 378 152)">D3 JR 约30–40分</text>
+    <text x="446" y="318" transform="rotate(-62 446 318)">D4 特急/巴士 约1.2–2.3小时</text>
+    <text x="294" y="433" transform="rotate(-18 294 433)">D5 JR+巴士</text>
+    <text x="352" y="296" transform="rotate(-42 352 296)">D6 直达巴士约2小时40分</text>
+  </g>
+  <g transform="translate(36,452)"><line x1="0" y1="0" x2="30" y2="0" stroke="#17324D" stroke-width="3"/><text x="38" y="4" font-size="12" fill="#5d6b76">JR</text>
+  <line x1="0" y1="20" x2="30" y2="20" stroke="#BD9560" stroke-width="3.5"/><text x="38" y="24" font-size="12" fill="#5d6b76">温泉段</text>
+  <line x1="0" y1="40" x2="30" y2="40" stroke="#BD9560" stroke-width="3.5" stroke-dasharray="9 7"/><text x="38" y="44" font-size="12" fill="#5d6b76">返札幌</text></g>
+  <text x="400" y="30" text-anchor="middle" font-family="serif" font-size="18" fill="#17324D" letter-spacing="4">北海道冬日路线示意</text>
+  </svg>`;
+  $('routemap').innerHTML=m;
+  $('maplegend').innerHTML=f('<span><b>顺序</b>：✈ 抵达 → ① 札幌 → ② 小樽（当天往返）→ ③ 登别 → ④ 洞爷湖 → 回札幌 → ✈ 离开</span><span>地图为示意，位置关系参照经纬度缩放，不代表精确路线与里程；耗时见交通章节。{{!}}</span>');
+})();
+
+/* ---------- DAYS DATA ---------- */
+const DAYS=[
+{n:1,date:'12月16日',wd:'周三',theme:'抵达札幌 · 灯饰初见',desc:'午后落地，坐 JR 进城，傍晚在大通公园迎接今年新翻修的白色灯饰与德式圣诞市集。',kind:'sapporo',img:IMG.odori,credit:'图：Daigaku2051 / Wikimedia Commons，[[文件页与授权|'+U.commonsOdori+']]',
+ route:['北京','新千岁机场','札幌','大通公园'],sleep:'札幌',
+ tl:[
+ ['~13:00','抵达新千岁机场','按实际航班平移。入境+取行李预留 60–75 分钟。{{!}}'],
+ ['13:45–14:15','前往 JR 新千岁机场站','站在航站楼地下一层；国际线到站台约步行 10 分钟（沿“国内线/JR”指示）[[来源|'+U.sapTrans+']]。可顺手买 SIM/IC 卡。','mv'],
+ ['14:20','JR 快速 Airport → 札幌站','约 37 分钟（特别快速约 33 分钟），白天约每 12 分钟一班；自由席可用 Suica/ICOCA/Kitaca 等 IC 卡刷进站，无需预约 {{v}} [[JR北海道官方|'+U.jrAir+']]','mv'],
+ ['15:00–15:30','札幌站 → 酒店','地铁 1 站到大通站，酒店距大通站 23 号出口约 1 分钟（Royal Park Canvas）；入住 15:00 起。拖着箱子别在结冰路面步行。','mv'],
+ ['15:30–16:15','入住、换雪地鞋','12 月札幌日落约 16:00 {{e}}，先放行李，趁蓝调出门。'],
+ ['16:30–18:30','大通公园白色灯饰 + 慕尼黑圣诞市集','灯饰 16:30 点亮；2026 年灯饰集中在大通西 3–5 丁目（西 3 有可穿越的光之拱门）；市集在西 1–2 丁目，11:00–21:00（最后点单 20:45），免费入场，餐饮另计 {{v}} [[灯饰官方|'+U.wi+']] [[市集官方|'+U.munich+']]'],
+ ['18:30–19:45','晚餐：圣诞市集小吃','热红酒、香肠、炖菜，买一只纪念马克杯。想吃热汤面：改去狸小路周边拉面店，不赶时间即可。'],
+ ['19:45–20:45','站前通灯饰散步 → 回酒店泡澡','站前通灯饰 16:30–22:00，札幌站到薄野约 1.5 公里 {{v}}；今天早点休息。']
+ ],
+ meals:['晚餐：圣诞市集（香肠/炖菜/热红酒）；想吃正餐可选拉面','早餐：机上/机场，或酒店'],
+ photo:['16:10–16:40 蓝调时刻：大通公园 + 电视塔同框（拍电视塔建议站大通西 3–4 丁目）','大通西 3 丁目“光之拱门”：2026 年新增 {{v}}','市集手持热红酒马克杯特写'],
+ notes:['若航班晚到（17:00 后落地）：直接入住，晚餐去市集（到 21:00）。','快速 Airport 8 点过后至 22 点过后约每 12 分钟一班，早晚班次较少 {{v}}。','给酒店发邮件说明预计到店时间。'],
+ planB:['暴雪/JR 停运：改乘机场巴士进城（同样可能晚点），或在机场温泉/餐厅等待；仍无法进城则机场附近住一晚，改 D1 为休息。','雨雪太大不想户外：把灯饰推到 D2/D6，D1 仅在酒店附近用餐。']},
+
+{n:2,date:'12月17日',wd:'周四',theme:'札幌城市日 · 夜景与烤肉',desc:'白天逛红砖厅舍、钟楼和狸小路，傍晚上藻岩山看“日本新三大夜景”，晚上去薄野吃成吉思汗。',kind:'sapporo',img:IMG.tvSnow,credit:'图：SElefant（2004）/ Wikimedia Commons，[[文件页与授权|'+U.commonsTV+']]',
+ route:['酒店','二条市场','红砖厅舍','时计台','狸小路','藻岩山','薄野'],sleep:'札幌',
+ tl:[
+ ['08:30–09:30','二条市场海鲜早餐','距 Royal Park Canvas 约 0.4 公里；海胆/鲑鱼子/帝王蟹，各摊位营业时间不同 {{!}}。'],
+ ['09:45–10:30','北海道厅旧本厅舍（红砖厅舍）','免费参观为主；2026 年新增“红砖厅舍”灯饰会场（16:30–22:00，至 2027/2/28）{{v}}。开放时间与休馆日 {{!}}'],
+ ['10:30–11:15','札幌市时计台','步行约 10 分钟，门票与闭馆时间 {{!}}（雪天拍照很好看）。','mv'],
+ ['11:30–12:45','午餐：汤咖喱 GARAKU 本店','南二条西 2 丁目 6-1 おくむらビル B1，11:30–15:00 / 17:00–20:30，不定休；常排队，建议 11:15 到 {{v}} [[来源|'+U.garaku+']]。备选：sitatte sapporo 店（与地下步行空间直连，排队较短）。'],
+ ['13:00–15:00','狸小路 + 大通公园白天','狸小路约 900 米、约 200 家店 [[来源|'+U.rawjpn+']]；顺便在市集买热红酒，换暖宝宝。'],
+ ['15:00–15:45','回酒店休息','充电、泡澡；今晚外出时间长。'],
+ ['15:45–16:45','前往藻岩山','乘札幌市电至“ロープウェイ入口”，再换免费接驳车到山麓站（约 5 分钟；接驳车首班时间在不同页面写法不一，{{!}}）。若时间紧张直接打车。','mv'],
+ ['17:00–18:30','藻岩山缆车 + 山顶夜景','冬季（12–3 月）营业 11:00–22:00，上行末班 21:30 {{v}} [[官网|'+U.moiwa+']]；日落约 16:00 后天色渐暗，17:00 上山可同时看到蓝调与夜景。山顶风大，务必戴帽子手套。悪天候会停运 {{!}}'],
+ ['19:00–19:45','下山 → 前往薄野','缆车/接驳/出租车组合；末班时间别赶。','mv'],
+ ['19:45–21:15','晚餐：成吉思汗 だるま 本店','南五条西 4 クリスタルビル 1F，17:00 起营业（至深夜），电话 011-552-6013；冬季周末排队常见，开门前到最稳 {{v}} [[来源|'+U.daruma+']]'],
+ ['21:30–22:00','大通公园夜景收尾','灯饰至 22:00；12/23–25 才延长到 24:00 {{v}}。']
+ ],
+ meals:['午餐：汤咖喱 GARAKU','晚餐：成吉思汗 だるま 本店（衣服会沾烟味，穿能洗的外套）'],
+ photo:['藻岩山 16:45–17:30：天空蓝紫渐变，城市灯光刚亮','红砖厅舍雪景（白天）','时计台 + 雪（上午光线）'],
+ notes:['藻岩山体感温度比市区低 5–10°C；山顶玻璃容易起雾，手机拍摄前擦镜头。','若今天雪大，可把藻岩山改成札幌电视塔观景台 [[官方信息|'+U.tv+']]（费用请以官网为准，旧资料价格不再沿用）{{!}}。'],
+ planB:['藻岩山停运/大雪：改为 JR Tower T38 展望室（札幌站直连），夜景同样好看（营业时间 {{!}}）。','だるま 排队过长：薄野周边选其他成吉思汗店（如ひげのうし 南5条店，17:00–23:30）[[来源|https://tabiiro.jp/gourmet/article/sapporo-jingisukan/]]。']},
+
+{n:3,date:'12月18日',wd:'周五',theme:'小樽运河一日 · 玻璃、音乐盒与甜点',desc:'早班 JR 去小樽，吃海鲜、逛堺町通，在日落后的煤气灯下看运河，晚上回札幌。',kind:'otaru',official:U.kita,
+ route:['札幌站','小樽站','三角市场','小樽运河','堺町通','札幌'],sleep:'札幌',
+ tl:[
+ ['08:45','札幌站 → 小樽站（JR 函馆本线/快速）','约 30–40 分钟，选“快速”最快（特别快速 Airport 约 32 分钟 {{v}} [[来源|https://www.cotaru.co/zh-hans/post/new-chitose-airport-to-otaru-jr-rapid-airport]]）；票价约 750 日元 {{e}}；买 IC 卡刷进即可。','mv'],
+ ['09:30–10:30','三角市场早餐','小樽站旁步行 3–5 分钟，海鲜丼；市场内各店营业时间 {{!}}。'],
+ ['10:30–11:45','小樽运河（北段）+ 浅草桥','从小樽站步行约 10 分钟；白天拍白雪+石造仓库。路面结冰，穿防滑鞋。'],
+ ['11:45–13:00','午餐：寿司/海鲜丼','小樽寿司屋通り一带；可选 北のどんぶり屋 滝波食堂、函太郎 小樽店（地址与营业时间请核对 {{!}}）。冬季周五中午相对宽松。'],
+ ['13:00–15:30','堺町通：玻璃、音乐盒、甜点','北一硝子三号館（营业约 9:00–18:00，北一ホール 9:00–17:30，LO 17:00，内有 167 盏煤油灯 {{v}} [[来源|'+U.kitaNavi+']] [[景点页|'+U.kita+']]）；小樽音乐盒堂本馆（1912 年砖造建筑，约 8 万件展品 {{v}} [[景点页|'+U.music+']]）；LeTAO 本店吃奶酪蛋糕；かま栄 工场直售店炸鱼糕 {{!}}。'],
+ ['15:30–16:00','咖啡/小憩','避风、暖手，等天色转蓝。'],
+ ['16:00–17:00','运河黄昏：煤气灯与蓝调','日落约 16:00 {{e}}，16:15–16:45 光线最好；沿运河中央桥附近看倒影。'],
+ ['17:15–17:30','步行回小樽站','约 15 分钟；若积雪厚可打车（几分钟）。','mv'],
+ ['17:40–18:20','小樽 → 札幌','JR 快速；预留 60 分钟缓冲（雪天延误常见）。','mv'],
+ ['19:00–20:30','晚餐：札幌拉面','例如 えびそば一幻 総本店（营业时间/地点以官网为准 {{!}}），或札幌拉面共和国一类的集中店。']
+ ],
+ meals:['早餐：三角市场海鲜丼','午餐：寿司屋通り海鲜','下午茶：LeTAO','晚餐：札幌拉面'],
+ photo:['16:15–16:45 运河蓝调 + 煤气灯','北一ホール暖黄灯光（室内，光线暗，手持稳住）','堺町通雪景，不要正午拍（光平）'],
+ notes:['小樽冬季积雪重，11–3 月总降雪约 6.6 米 [[来源|https://encycloreader.org/r/wikipedia.php?q=Otaru]]。别排太满，走路比想象慢。','小樽雪灯之路在 2 月，本次<b>不会遇到</b> [[JNTO|'+U.snowlight+']]。','天狗山缆车夜景作为可选：18:00 后回程会更紧，本行程不建议加。'],
+ planB:['大雪/JR 延误：提前一班返回札幌，或把“堺町通”买物压缩到 2 小时内。','小樽雨雪太大：室内备选——小樽艺术村（浮世絵・仿鸟美术馆等建筑群）、北一硝子的多栋店馆。','JR 全线停运：改乘高速巴士“高速おたる号”（约 1 小时）{{!}}。']},
+
+{n:4,date:'12月19日',wd:'周六',theme:'登别 · 地狱谷与温泉旅馆',desc:'坐特急去登别，下午走地狱谷，傍晚回到温泉旅馆：泡汤、会席/自助、夜里听硫磺泉的水声。',kind:'noboribetsu',official:U.jigoku,
+ route:['札幌站','登别站','登别温泉','地狱谷','温泉旅馆'],sleep:'登别温泉',
+ tl:[
+ ['08:30–09:15','早餐 + 寄存大行李','只带一只小包（2 晚的换洗衣物）；请酒店寄存大箱子至 D6（提前邮件确认）。'],
+ ['09:30–10:00','札幌站 → 登别站（JR 特急 北斗 / すずらん）','约 1 小时 10–20 分钟 {{e}}，请上 JR 北海道官网查当天时刻并订指定席；北斗 2 号不停登别，上车前确认停站 {{v}} [[北斗停站资料|https://ja.wikipedia.org/wiki/%E5%8C%97%E6%96%97_(%E5%88%97%E8%BB%8A)]]。室兰线 8 月暴雨受损已于 9/10 全线复驶，仍可能因徐行延误约 10 分钟 {{v}} [[新闻|'+U.muroran+']]','mv'],
+ ['~11:15','登别站 → 登别温泉（道南巴士）','约 15 分钟，单程约 350 日元（旧资料）{{!}}；班次与等待时间请事先查；也可出租车 {{!}}。','mv'],
+ ['11:30–12:15','午餐：温泉街','温泉市场周边（藤崎わさび园、地啤“鬼伝説”等），先把行李寄存酒店前台（第一泷本馆入住 14:00 起 {{v}}）。'],
+ ['12:15–14:15','地狱谷散步','直径约 450 米的爆裂火口遗迹，每天涌出约 1 万吨温泉；步道免费，全程走到“铁泉池”约 1–2 小时 {{v}} [[景点页|'+U.jigoku+']]。冬季路面湿滑，务必穿冰爪鞋；大汤沼停车场冬季封闭，不建议深入大汤沼段 {{v}}。'],
+ ['14:15–15:00','登记入住','第一泷本馆有 35 个浴槽、5 种泉质，男汤露天可望地狱谷 {{v}} [[酒店资料|'+U.takiList+']]；女汤景观以自然风景为主，情侣可错开泡汤时间 {{!}}。'],
+ ['15:00–17:45','泡汤、休息','泡汤前后补水；硫磺泉会让银饰变色，摘下首饰。'],
+ ['18:00–20:00','酒店晚餐','第一泷本馆为自助餐/会席（半包间“滝本御膳”等）{{v}}；预订时选好餐种与用餐时间。'],
+ ['20:30–21:30','夜间温泉街 / 地狱谷“鬼火之路”点灯','夜间点灯是否在 12 月举行及开放时间请向观光协会确认 {{!}} [[登别温泉官网|'+U.nobSpa+']] [[介绍|'+U.nap+']]']
+ ],
+ meals:['午餐：温泉街','晚餐：酒店自助/会席','早餐：酒店'],
+ photo:['地狱谷展望台：雪与蒸汽同框（上午或下午 15:00 前）','酒店窗外雪景','温泉街夜景与蒸汽'],
+ notes:['周六入住价格通常高于平日，若可调整，D4/D5 与行程交换看价差 {{!}}。','冬季泡汤前后避免酒精过量；温差大。','手机/相机进浴场区注意保暖。'],
+ planB:['特急停运：改乘高速巴士“高速おんせん号”（札幌—登别温泉约 1 小时 40 分–2 小时 20 分，需预约）{{v}} [[来源|'+U.intercity+']]。','酒店若提供札幌接驳（部分旅馆有付费巴士）可作备用，需提前预约，是否运行及时刻 {{!}}。','地狱谷步道关闭/积雪太厚：改为温泉街散步 + 酒店温泉，不要硬走。']},
+
+{n:5,date:'12月20日',wd:'周日',theme:'登别 → 洞爷湖 · 湖畔慢时光',desc:'早上最后一次泡汤，坐 JR 与巴士去洞爷湖；下午沿湖散步，晚上在湖景酒店享受温泉与晚餐。',kind:'toya',official:U.toyaGuide,
+ route:['登别温泉','登别站','洞爷站','洞爷湖温泉'],sleep:'洞爷湖温泉',
+ tl:[
+ ['08:00–09:30','最后一次泡汤 + 早餐','洞爷湖有 3 小时左右路程，不要拖延。'],
+ ['10:00','退房','把行李交给门口接驳或前台叫车。'],
+ ['10:20–10:45','道南巴士 → 登别站','约 15 分钟 {{!}}','mv'],
+ ['~11:15','JR 特急 登别 → 洞爷','约 40–55 分钟 {{e}}；请查询确认所乘列车停洞爷（北斗 2 号过站不停）{{v}}。','mv'],
+ ['~12:15','洞爷站 → 洞爷湖温泉（道南巴士，约 20 分钟）','官方活动页写明 JR 洞爷站→洞爷湖温泉乘巴士约 20 分钟 {{v}} [[来源|https://rurubu.jp/andmore/spot/20001075]]；若住在 Windsor Hotel，需提前预约从洞爷站出发的接驳车（约 40 分钟）{{v}} [[酒店资料|'+U.windsorKnt+']]。','mv'],
+ ['12:45–14:00','午餐 + 寄存行李','湖畔餐厅/酒店内餐厅；入住通常 14:00–15:00 起 {{!}}。'],
+ ['14:00–16:00','湖畔步道/足浴/咖啡','洞爷湖水深，冬季也不完全结冰 [[来源|https://www.mlit.go.jp/tagengo-db/en/H30-00066.html]]；看对岸羊蹄山与中岛。'],
+ ['16:00–16:45','日落蓝调','拍照最佳；湖面平静时倒影漂亮。'],
+ ['16:45–18:15','入住 + 温泉','洞爷湖万世阁 Lakeside Terrace 的顶层“星之汤”有无边际露天，望洞爷湖与羊蹄山 {{v}} [[酒店资料|'+U.manseList+']]；男女汤日替换，次日早晨可泡另一池。'],
+ ['18:30–20:30','酒店晚餐','1 泊 2 食自助/会席，按预约时段用餐 {{!}}。'],
+ ['20:30–21:15','温泉街灯饰隧道（可选）','温泉街“にぎわい広場”灯饰隧道（约 40 万球）去年为 2025/11/1–2026/4/27，本季日期 {{!}} [[来源|https://hanabi.walkerplus.com/detail/ar0101e555835/]]']
+ ],
+ meals:['午餐：洞爷湖畔','晚餐：酒店'],
+ photo:['16:00–16:45 湖面 + 羊蹄山方向天空','酒店无边际露天风吕（遵守酒店拍照规定，勿拍他人）','湖畔步道雪景'],
+ notes:['冬季花火：洞爷湖温泉冬花火 2026 年为 2/3–2/12，<b>12 月没有</b>；夏季长跑花火 4/28–10/31，同样没有 {{v}} [[官方|'+U.fireworks+']]','Windsor Hotel 位于山顶（标高约 625 米），远离湖畔步道，不适合“酒店出来就散步”的玩法；它更适合“全天待在酒店”的度假型停留。'],
+ planB:['JR/巴士延误：改乘下一班，午餐推迟、湖畔步行缩短；若整日停运，联系两家酒店确认续住或改期 {{!}}。','暴雪导致傍晚无法外出：酒店内泡汤 + 晚餐，把步道留给次日早晨。','寒波：体感 -10°C 左右，缩短户外时间。']},
+
+{n:6,date:'12月21日',wd:'周一',theme:'回到札幌 · 购物与海鲜',desc:'早晨再泡一次湖景温泉，坐直达巴士回札幌，傍晚逛站前购物与灯饰，晚上吃蟹和寿司。',kind:'sapporo',img:IMG.tv1,credit:'图：Wikimedia Commons，[[文件页与授权|'+U.commonsTV1+']]',
+ route:['洞爷湖温泉','札幌站前','酒店','札幌站商圈'],sleep:'札幌',
+ tl:[
+ ['07:30–09:30','晨汤 + 早餐','泡另一池（男女日替换）。'],
+ ['10:30','退房','提前订好返程车票。'],
+ ['11:00 {{!}}','洞爷湖温泉 → 札幌站前（道南巴士）','官方页面：札幌站前—洞爷湖温泉约 2 小时 40 分钟，需预约 {{v}} [[来源|'+U.intercity+']]；具体班次请查道南巴士 [[道南巴士|'+U.donan+']]。备选：巴士→洞爷站→JR 特急回札幌（约 1 小时 50 分 {{e}}）。','mv'],
+ ['~13:45','抵达札幌（站前巴士站）','札幌站前日本生命ビル/ sitatte 一带 {{!}}。步行或地铁回酒店。','mv'],
+ ['14:15–15:00','入住 + 取回行李','提前向酒店确认 D6 入住与行李寄存。'],
+ ['15:00–17:30','购物：札幌站商圈、大丸、Stellar Place','白色恋人、六花亭、LeTAO、Royce 等可买（品牌名；店铺位置与营业时间 {{!}}）。'],
+ ['16:30–18:00','站前通灯饰与札幌站南口灯饰','站前通 16:30–22:00；站南口广场 2026 新增 Color Wall，亮到 2027/3/14 {{v}} [[来源|https://hokkaido.letsgojp.com/archives/410036/]]'],
+ ['18:30–20:30','晚餐：螃蟹或寿司','蟹料理店（需订位；店铺与价格 {{!}}），或回转寿司/寿司店；冬季帝王蟹/松叶蟹价格偏高。']
+ ],
+ meals:['午餐：车上便当/车站便当','晚餐：蟹 / 寿司'],
+ photo:['札幌站南口 Color Wall（2026 新增）','站前通光之回廊'],
+ notes:['回札幌当天尽量不排大型行程，把天气缓冲留给车程。','伴手礼提前一天买，机场也能买但选择较少、价格常更高 {{e}}。'],
+ planB:['直达巴士取消：改 JR（洞爷站→札幌）；若同时停运，等待并把购物行程取消，酒店住宿向酒店联系。','晚点太多：取消晚餐订位，改在酒店周边简餐。']},
+
+{n:7,date:'12月22日',wd:'周二',theme:'返程 · 札幌 → 新千岁 → 北京',desc:'慢慢吃早餐，JR 去机场，把没买完的伴手礼留在机场。',kind:'hotel',official:U.royal,
+ route:['札幌站','新千岁机场','北京'],sleep:'—',
+ tl:[
+ ['08:30–09:30','早餐、退房','提前一晚打包完。'],
+ ['~10:30','札幌站 → 新千岁机场（JR 快速 Airport）','约 37 分钟；晚点/停运风险下，国际线建议提前 3 小时到机场（视航班而定）{{v}}','mv'],
+ ['~11:15','机场值机、退税、免税店','JR 机场站到国际线航站楼步行约 10 分钟 {{v}}。'],
+ ['11:30–13:00','机场用餐 / 北海道拉面道场','机场内可买白色恋人、Royce、LeTAO 等。'],
+ ['出发时间','国际线登机','按实际航班；若起飞在中午前，则需提前一小时出发，且提前一天订酒店早餐盒 {{!}}。']
+ ],
+ meals:['早餐：酒店','午餐：机场'],
+ photo:['机场国内线航站楼雪景 / 起飞前的雪原'],
+ notes:['暴雪时新千岁机场可能出现延误或取消：预留备用日，或购买灵活机票。','伴手礼的液体/凝胶类需符合航司手提规定。'],
+ planB:['航班取消：联系航司改签；酒店/札幌附近续住；JR/机场开放咨询窗口使用。']}
+];
+
+/* ---------- 03 overview cards ---------- */
+$('dayo').innerHTML=DAYS.map(d=>`<a href="#day${d.n}"><div class="d">D${d.n}</div><div class="dt">${d.date} ${d.wd}</div><div class="th">${d.theme}</div><div class="sl">${d.sleep}</div></a>`).join('');
+
+/* ---------- 04 day cards ---------- */
+$('daybar').innerHTML=DAYS.map(d=>`<a href="#day${d.n}" data-d="${d.n}">D${d.n} ${d.date.replace('月','/').replace('日','')}</a>`).join('');
+$('dailylist').innerHTML=DAYS.map(d=>{
+  const rt=d.route.map(x=>`<span class="c">${x}</span>`).join('<span class="ar">→</span>');
+  const tl=d.tl.map(e=>{const mv=e[3]==='mv'?' mv':'';return `<div class="ev${mv}"><div class="t">${f(e[0])}</div><div class="b"><b>${f(e[1])}</b><span>${f(e[2])}</span></div></div>`}).join('');
+  return `<article class="day" id="day${d.n}">
+  <div class="dayhead"><div class="l"><div class="no">DAY ${String(d.n).padStart(2,'0')}</div><h3>${d.theme}</h3><p>${d.desc}</p><div class="dd">${d.date} · ${d.wd} · 夜宿 ${d.sleep}</div></div>
+  ${fig(d.kind,d.theme+'示意图',{src:d.img,credit:d.credit,official:d.official,seed:d.n*13})}</div>
+  <div class="chips"><b style="color:var(--navy);margin-right:4px">路线</b>${rt}<span class="sleep">住宿：${d.sleep}</span></div>
+  <div class="daybody"><div class="tl"><h4>TIMELINE · 时间轴</h4>${tl}</div>
+  <div class="aside">
+    <section><h4>MEALS · 吃</h4><ul class="clean">${d.meals.map(x=>`<li>${f(x)}</li>`).join('')}</ul></section>
+    <section><h4>PHOTO · 拍照</h4><ul class="clean">${d.photo.map(x=>`<li>${f(x)}</li>`).join('')}</ul></section>
+    <section><h4>NOTES · 注意</h4><ul class="clean">${d.notes.map(x=>`<li>${f(x)}</li>`).join('')}</ul></section>
+    <details class="planb"><summary>雨雪 / 列车延误 备选</summary><ul class="clean">${d.planB.map(x=>`<li>${f(x)}</li>`).join('')}</ul></details>
+  </div></div></article>`;
+}).join('');
+
+/* ---------- 05 hotels ---------- */
+const HOTELS=[
+ {area:'札幌 SAPPORO',title:'城市酒店 · 3+1 晚',list:[
+  {name:'The Royal Park Canvas – Sapporo Odori Park',jp:'ザ ロイヤルパーク キャンバス 札幌大通公園',pick:true,kind:'sapporo',
+   loc:'大通公园西 1 丁目，距大通站 23 号出口约 1 分钟，正对札幌电视塔；步行可达二条市场（约 0.4 公里）、时计台、狸小路 [[来源|https://index.japanstation.com/hotel/the-royal-park-canvas-sapporo-odori-park/]]。距离札幌站约 9–15 分钟步行或地铁 1 站。',
+   feat:'屋顶木平台（篝火/户外影院等活动随季节变化，{{!}}）、全日餐厅 HOKKAIDO CUISINE「KAMUY」、行李寄存。位置直接对着灯饰与圣诞市集。',
+   room:'选高楼层或电视塔方向房（视景以实际房型为准 {{!}}）。',
+   meal:'可订早餐；晚餐建议在外面吃。',onsen:'无房内温泉。',price:'官网实时价；预算按每晚约 2.4 万日元估算 {{e}}。',
+   url:U.royal,urlt:'官方页',why:'灯饰与市集就在门口，晚上随时回房休息；D4–D5 外宿时可寄存大箱。'},
+  {name:'JR Tower Hotel Nikko Sapporo',jp:'JRタワーホテル日航札幌',pick:false,kind:'hotel',
+   loc:'札幌站直连（JR 塔内），去机场最方便；到大通公园步行约 10–15 分钟 [[资料页|'+U.nikko+']]。',
+   feat:'高层景观、法餐 Mikuni、大堂咖啡；站内商圈购物、餐饮集中。',room:'高层城景房（景观与夜景 {{!}}）。',meal:'可订早餐 {{!}}',onsen:'未核实是否有温泉大浴场 {{!}}',price:'官网实时价；预算同样按每晚约 2.4 万日元估算 {{e}}。',
+   url:U.nikko,urlt:'资料页（官网请搜索酒店名）',why:'如果你更看重 D1/D6/D7 的交通无缝，这是备选；缺点是离大通灯饰需步行或地铁。'}
+ ]},
+ {area:'登别 NOBORIBETSU',title:'温泉旅馆 · 1 晚',list:[
+  {name:'Dai-ichi Takimotokan（第一泷本馆）',jp:'第一滝本館',pick:true,kind:'noboribetsu',
+   loc:'登别温泉街，距地狱谷步行约 10 分钟；JR 登别站 → 道南巴士约 15 分钟到“第一滝本前”下车即到 [[资料页|'+U.takiList+']]。',
+   feat:'创业 160 年以上的老字号；约 1,500 坪大浴场，35 个浴槽、5 种泉质，男汤露天可望地狱谷；晚餐有自助与会席可选 {{v}} [[酒店官网|'+U.taki+']]。',
+   room:'本馆特别室/和室（含“プレミアム/デラックス”等级，房型以官网为准 {{!}}）。',meal:'1 泊 2 食（自助餐含海鲜、螃蟹类或会席）{{v}}',onsen:'公共温泉为主；房内私汤请向酒店确认 {{!}}',
+   price:'参考：デラックス 1 泊 2 食 31,000 日元起、プレミアム 40,000 日元起（均为 2 人 1 室每人价，含税与服务费；更新日期未标注，{{e}}）[[来源|'+U.takiList+']]。',
+   url:U.taki,urlt:'官方页（英文）',why:'真正值得“专程入住”的类型：温泉本身就是行程。注：官网信息显示 2027/3/15–4/28 东馆休馆，不影响 12 月 {{v}}。'},
+  {name:'Noboribetsu Grand Hotel（登别グランドホテル）',jp:'祝いの宿 登別グランドホテル',pick:false,kind:'onsen',
+   loc:'登别温泉街；JR 登别站路线巴士约 15 分钟，距新千岁机场车程约 60 分钟 [[资料页|'+U.grandJalan+']]。',
+   feat:'有“登别迎宾馆”之称；罗马式圆顶大浴场（硫黄、食盐、铁泉），庭院瀑布露天风吕，鬼サウナ；晚餐自助 [[资料页|'+U.grandList+']]。',
+   room:'可选露天风吕付客室（房型与价格 {{!}}）。',meal:'夕食バイキング：18:00–20:00，可分二部 {{v}}',onsen:'有“露天风呂付客室”类型 {{v}} [[来源|https://icotto.jp/hotels-300/]]',
+   price:'官网/预订页实时价；预算按每人每晚约 2 万日元（含 2 食）估算 {{e}}。',
+   url:U.grandJalan,urlt:'预订页（Jalan）',why:'更偏“度假酒店”气质、浴场设施丰富；若想房内私汤，这里是更接近的候选。预订页写有札幌⇄登别的付费巴士，价格与班次 {{!}}。'}
+ ]},
+ {area:'洞爷湖 LAKE TOYA',title:'湖景温泉酒店 · 1 晚',list:[
+  {name:'洞爷湖万世阁 Lakeside Terrace',jp:'洞爷湖万世閣ホテルレイクサイドテラス',pick:true,kind:'toya',
+   loc:'洞爷湖温泉街，湖畔；JR 洞爷站乘道南巴士到“中央通”下车即到 [[资料页|https://icotto.jp/presses/9256]]。步行可达湖畔步道与温泉街。',
+   feat:'大面积玻璃望湖大堂；顶层大浴场“星之汤”有无边际露天、望洞爷湖与羊蹄山；地下“月之汤”有芬兰桑拿；2024 年新增 lake sauna 区 {{v}} [[资料页|'+U.manseList+']] [[官网|'+U.manse+']]。',
+   room:'湖景房优先（视景请选“レイクビュー”类 {{!}}）。',meal:'1 泊 2 食（自助）{{v}}',onsen:'公共温泉；客室露天风吕 {{!}}',
+   price:'官网实时价；预算按每人每晚约 2.4 万日元（含 2 食）估算 {{e}}。',
+   url:U.manse,urlt:'官方页（英文）',why:'位置在湖边，晚上能散步看灯饰；“星之汤”视野是这家酒店最大的卖点。'},
+  {name:'The Windsor Hotel Toya Resort & Spa',jp:'ザ・ウィンザーホテル洞爷リゾート&スパ',pick:false,kind:'hotel',
+   loc:'洞爷湖北侧山顶（标高约 625 米），2008 年 G8 峰会会场；JR 洞爷站有需预约的接驳车约 40 分钟，车程约 2 小时可自新千岁机场到达 {{v}} [[资料页|'+U.windsorKnt+']]。',
+   feat:'大堂望湖，日式数寄屋造温泉“山泉”（宿客免费，露天风吕与桧风吕男女日替换），米其林星级铁板烧、9 个餐饮空间 {{v}} [[资料页|'+U.windsorList+']]。',
+   room:'ジュニアスイート（约 58 平方米）/ スーペリア（约 40 平方米）{{v}}',meal:'多家餐厅，房价是否含餐视方案 {{!}}',onsen:'公共温泉 山泉；房内私汤 {{!}}',
+   price:'参考：某聚合页标 24,310 日元起（日期与基准未注明，{{e}}）[[来源|https://aumo.jp/articles/73577]]；实际以官网为准。',
+   url:U.windsorKnt,urlt:'资料页（官网请搜索酒店名）',why:'更偏“酒店本身即目的地”的度假体验。缺点：离湖畔与温泉街远，D5 下午不适合散步。'}
+ ]}
+];
+$('hotellist').innerHTML=HOTELS.map(g=>`<h3 class="areah">${g.area}<small>${g.title}</small></h3>`+g.list.map(h=>`<div class="hotel">${fig(h.kind,h.name+'示意图',{official:h.url,seed:h.name.length*5})}<div class="hb"><div class="area">${g.area}</div><h3>${h.name}${h.pick?'<span class="pick">首选</span>':''}</h3>
+<p style="color:var(--mute);margin:0 0 6px">${h.jp}</p>
+<dl class="kv"><dt>位置交通</dt><dd>${f(h.loc)}</dd><dt>特色</dt><dd>${f(h.feat)}</dd><dt>推荐房型</dt><dd>${f(h.room)}</dd><dt>餐食</dt><dd>${f(h.meal)}</dd><dt>私汤</dt><dd>${f(h.onsen)}</dd><dt>价格</dt><dd>${f(h.price)}</dd><dt>预订</dt><dd>${f('[['+h.urlt+'|'+h.url+']]')}</dd></dl>
+<p><b>为什么适合：</b>${f(h.why)}</p></div></div>`).join('')).join('');
+
+/* ---------- 06 transport ---------- */
+$('rail-alert').innerHTML=f('<b>2026 年 8 月 27 日大雨</b>曾导致 JR 室兰线中断、特急北斗停运，已于 <b>9 月 10 日首班车起全线恢复</b>，复驶后部分区间徐行，列车可能延误约 10 分钟 {{v}} [[新闻|'+U.muroran+']] [[复驶后状况|'+U.hokutoDelay+']]。出发前与当天早晨请在 [[JR北海道运行信息|'+U.jrOps+']] 复核。');
+const TR=[
+ ['北京 → 新千岁','直飞（国航）/中转','北京首都/大兴 → CTS','约 4–5 小时 {{e}}','机票估算，见预算','按航司','[[航线资料|'+U.flightCTS+']]'],
+ ['新千岁 → 札幌','JR 快速 Airport','新千岁机场站 → 札幌站','约 33–37 分钟 {{v}}','约 1,150–1,200 日元 {{e}}','自由席无需预约；可刷 IC 卡 {{v}}','[[JR官方|'+U.jrAir+']]'],
+ ['札幌 ⇄ 小樽','JR 函馆本线（快速）','札幌站 ⇄ 小樽站','约 30–40 分钟（快速最快约 32 分）{{v}}','单程约 750 日元 {{e}}','无需预约，IC 卡可用','[[JR官方|'+U.jr+']]'],
+ ['札幌 → 登别','JR 特急 北斗/すずらん','札幌站 → 登别站','约 1 小时 10–20 分钟 {{e}}','单程约 4,500–5,000 日元（含指定席）{{e}}','建议订指定席；确认停站','[[JR官方|'+U.jrOps+']]'],
+ ['札幌 → 登别温泉','高速巴士“高速おんせん号”（道南巴士）','札幌站前 → 登别温泉','约 1 小时 40 分–2 小时 20 分 {{v}}','比价站最低价约 2,500–3,000 日元 {{e}}','需预约 {{v}}','[[道南巴士|'+U.donan+']] [[官方说明|'+U.intercity+']]'],
+ ['登别站 ⇄ 登别温泉','道南巴士','登别站 → 登别温泉（巴士总站）','约 15 分钟 {{v}}','约 350 日元（旧资料）{{!}}','无需预约','[[道南巴士|'+U.donan+']]'],
+ ['登别 → 洞爷湖','JR 特急 + 巴士','登别站 → 洞爷站 → 洞爷湖温泉','JR 约 40–55 分钟 {{e}} + 巴士约 20 分钟 {{v}}','合计约 3,500–4,500 日元 {{e}}','建议订指定席','[[洞爷湖温泉巴士|'+U.toyaBus+']]'],
+ ['洞爷湖 → 札幌','道南巴士直达（札幌—洞爷湖线）','洞爷湖温泉 → 札幌站前','约 2 小时 40 分钟 {{v}}','约 3,000–3,500 日元 {{e}}','需预约 {{v}}','[[线路停靠|'+U.bus+']] [[官方说明|'+U.intercity+']]'],
+ ['札幌 → 新千岁','JR 快速 Airport','札幌站 → 新千岁机场站','约 33–37 分钟 {{v}}','约 1,150–1,200 日元 {{e}}','无需预约','[[JR官方|'+U.jrAir+']]']
+];
+$('transtable').innerHTML=`<thead><tr><th>段落</th><th>交通方式</th><th>出发→到达</th><th>耗时</th><th>价格参考</th><th>预约</th><th>官方查询</th></tr></thead><tbody>`+TR.map(r=>`<tr>${r.map(c=>`<td>${f(c)}</td>`).join('')}</tr>`).join('')+`</tbody>`;
+$('transnotes').innerHTML=[
+['为什么不推荐自驾',['冬季道路结冰、能见度差；道南巴士也提醒可能因道路状况延误 {{v}}。','非雪地驾驶经验者不要默认自驾；JR+巴士更稳。','洞爷湖/登别段停车费、冬季胎需求都会增加成本。']],
+['缓冲时间原则',['每次跨城移动前后至少预留 60–90 分钟。','D7 回程当天不要排任何当日往返行程。','D4/D5 转移不要赶最后一班车，错过会影响晚餐与酒店入住。','JR 站内“綠色窗口”可帮改签、咨询。']],
+['买票/订位',['JR 特急：车站窗口、自动售票机、官网 {{!}}；2026 年之后购票渠道以官方为准。','长途巴士：道南巴士 + 乘换案内“高速巴士情报”可查停靠站与时刻（参考：[[札幌—洞爷湖线停靠|'+U.bus+']]）。','酒店接驳：多数需提前 1–3 天预约 {{!}}。']],
+['天气与运行信息',['JR 北海道官网/APP 查看运休信息。','道南巴士官网查看运行状况；官方页面也提醒需向巴士公司确认运行状况后再规划 [[来源|'+U.intercity+']]。','札幌 12 月日照短，换乘尽量安排在日落前（约 16:00）。']]
+].map(n=>`<div class="card"><h3>${n[0]}</h3><ul class="clean">${n[1].map(x=>`<li>${f(x)}</li>`).join('')}</ul></div>`).join('');
+
+/* ---------- 07 spots ---------- */
+const SPOTS=[
+ {area:'札幌 SAPPORO',items:[
+  {n:'大通公园 + 白色灯饰',kind:'sapporo',src:IMG.odori,cr:'图：Daigaku2051 / Wikimedia Commons，[[授权|'+U.commonsOdori+']]',pri:'★必去',p:1,
+   when:'16:30–22:00（12/23–25 至 24:00）',dur:'1.5–2.5 小时',tr:'地铁大通站；6/5/2 号出口分别通往西 3/4/5 丁目',see:'2026 年大通会场集中在西 3–5 丁目：西 3 光之拱门、西 4 雪花隧道、西 5 星空互动灯光 [[来源|'+U.trip+']]',fee:'免费',tip:'16:10 先到，拍蓝调到亮灯；热红酒暖手。',w:'灯饰只到 12/25，本次 12/16–21 全部覆盖 {{v}}。',link:U.wi,lt:'灯饰官方'},
+  {n:'慕尼黑圣诞市集',kind:'food',pri:'★必去',p:1,when:'11:00–21:00（最后点单 20:45）',dur:'1–1.5 小时',tr:'大通西 1–2 丁目',see:'约 30 个摊位：热红酒、香肠、圣诞饰品；2026 年首次扩至西 1、2 丁目两处 {{v}} [[来源|'+U.rawjpn+']]',fee:'免费入场，餐饮另计',tip:'买纪念马克杯，杯押金规则以现场为准 {{!}}。',w:'12/25 结束，在札幌期间都可去。',link:U.munich,lt:'官方页'},
+  {n:'札幌电视塔',kind:'sapporo',src:IMG.tvSnow,cr:'图：SElefant / Wikimedia Commons，[[授权|'+U.commonsTV+']]',pri:'推荐',p:0,when:'约 9:00–22:00 {{!}}',dur:'40 分钟',tr:'大通站',see:'展望台约 90 米，俯瞰大通公园与灯饰 {{v}} [[来源|https://en.visit-hokkaido.jp/?p=1376]]',fee:'请以官网为准 {{!}}（旧资料 720 日元，不沿用）',tip:'白色灯饰期间可预约闭馆后 30 分钟的情侣时段（需预约）{{v}} [[来源|https://cdn.gltjp.com/en/directory/item/13587/]]',w:'与酒店同街，顺路性价比高。',link:U.tv,lt:'观光信息'},
+  {n:'狸小路商店街',kind:'food',pri:'推荐',p:0,when:'店铺多在 10:00–22:00 {{!}}',dur:'1–1.5 小时',tr:'地铁大通/薄野 / 步行',see:'约 900 米拱廊、约 200 家店，药妆与伴手礼 [[来源|'+U.rawjpn+']]',fee:'免费',tip:'拱廊内不怕雪；买药妆先查免税规则 {{!}}。',w:'适合雪天室内逛。',link:U.rawjpn,lt:'参考'},
+  {n:'藻岩山夜景',kind:'sapporo',pri:'★必去',p:1,when:'冬季 11:00–22:00，上行末班 21:30',dur:'2–3 小时（含往返）',tr:'市电“ロープウェイ入口”→免费接驳约 5 分钟',see:'缆车+迷你缆车上山，被列为“日本新三大夜景”之一 {{v}} [[来源|https://skyticket.jp/guide/465065/]]',fee:'请以官网为准 {{!}}',tip:'17:00 上山看蓝调+夜景；山顶风大。',w:'悪天候会停运；备选 JR Tower T38。',link:U.moiwa,lt:'官网'}
+ ]},
+ {area:'小樽 OTARU',items:[
+  {n:'小樽运河',kind:'otaru',official:U.kita,pri:'★必去',p:1,when:'全天（夜景为主）',dur:'1.5–2 小时',tr:'JR 小樽站步行约 10 分钟',see:'石造仓库、煤气灯、冬雪',fee:'免费',tip:'16:15–16:45 拍蓝调。',w:'12 月看不到雪灯之路（2 月）。',link:U.snowlight,lt:'雪灯之路资料'},
+  {n:'堺町通 + 北一硝子三号館',kind:'otaru',official:U.kita,pri:'★必去',p:1,when:'约 9:00–18:00',dur:'2–2.5 小时',tr:'南小樽站步行约 8 分钟 / 从运河步行',see:'1891 年建石造仓库、167 盏石油灯“北一ホール” {{v}}',fee:'免费入场，购物/餐饮另计',tip:'周末北一ホール常排队，上午去。',w:'玻璃杯是最佳纪念品；易碎注意包装。',link:U.kita,lt:'景点页'},
+  {n:'小樽音乐盒堂本馆',kind:'otaru',official:U.music,pri:'推荐',p:0,when:'约 9:00–18:00 {{!}}',dur:'30–45 分钟',tr:'堺町通与入船通交叉处',see:'1912 年建砖造馆，约 8 万件展品 {{v}}',fee:'免费入场',tip:'可做手作音乐盒 {{!}}。',w:'雪天室内去处。',link:U.music,lt:'景点页'},
+  {n:'三角市场',kind:'food',pri:'推荐',p:0,when:'上午为主 {{!}}',dur:'1 小时',tr:'小樽站旁',see:'海鲜丼、早餐',fee:'每人约 2,000–3,500 日元 {{e}}',tip:'早点去，避开 11 点排队。',w:'冬季海鲜好吃；价格因品而异。',link:U.hokkaidoLove,lt:'北海道官方旅游网站'},
+  {n:'天狗山缆车夜景',kind:'otaru',pri:'可选',p:0,when:'—',dur:'1.5–2 小时',tr:'小樽站出发再换乘/出租车',see:'俯瞰小樽港夜景',fee:'{{!}}',tip:'本行程时间紧，不建议加。',w:'优先级低：返回札幌时间会很晚。',link:U.hokkaidoLove,lt:'官方旅游网站'}
+ ]},
+ {area:'登别 NOBORIBETSU',items:[
+  {n:'登别地狱谷',kind:'noboribetsu',official:U.jigoku,pri:'★必去',p:1,when:'步道 24 小时可进入 {{!}}（冬季请白天）',dur:'1–2 小时',tr:'登别站 → 道南巴士约 15 分钟，再步行约 10 分钟',see:'爆裂火口遗迹，直径约 450 米；每日涌出约 1 万吨温泉；白色蒸汽与雪景 {{v}} [[来源|'+U.jigoku+']] [[酒店官方雪景博客|'+U.takiSnow+']]',fee:'免费；车停地狱谷停车场 500 日元',tip:'上午光线好、人少；走到铁泉池的步道较长，雪天只到展望台即可。',w:'冬季湿滑，必须防滑。',link:U.jigoku,lt:'景点页'},
+  {n:'登别温泉街',kind:'onsen',official:U.nobSpa,pri:'推荐',p:0,when:'全天',dur:'1–2 小时',tr:'登别温泉巴士总站',see:'温泉市场、鬼雕像、药师如来堂、足汤（大汤沼方向，冬季能否前往 {{!}}）',fee:'免费/小额',tip:'晚上蒸汽与灯光很有氛围。',w:'与酒店结合。',link:U.nobSpa,lt:'登别温泉官网'},
+  {n:'温泉旅馆体验',kind:'onsen',official:U.taki,pri:'★必去',p:1,when:'入住 14:00–15:00，退房 10:00',dur:'一晚',tr:'酒店接驳/巴士',see:'浴场、晚餐、和室',fee:'见酒店章节',tip:'不要把时间花在景点上；泡汤是主角。',w:'本次预算的“重头戏”。',link:U.taki,lt:'酒店官网'}
+ ]},
+ {area:'洞爷湖 LAKE TOYA',items:[
+  {n:'洞爷湖湖畔步道',kind:'toya',official:U.toyaGuide,pri:'★必去',p:1,when:'全天；日落约 16:00',dur:'1–1.5 小时',tr:'温泉街步行',see:'湖面不结冰 {{v}}，对岸羊蹄山、中岛；蓝调时分很美',fee:'免费',tip:'16:00–16:45 最佳；穿防滑与防风外套。',w:'这是洞爷湖的“主线”。',link:U.toyaGuide,lt:'参考指南'},
+  {n:'湖景温泉酒店景观',kind:'hotel',official:U.manse,pri:'★必去',p:1,when:'入住期间',dur:'—',tr:'—',see:'顶层无边际露天风吕望湖与羊蹄山 {{v}}',fee:'含在房价中',tip:'清晨泡另一池。',w:'见酒店章节。',link:U.manse,lt:'官网'},
+  {n:'有珠山 / 昭和新山',kind:'toya',pri:'可选',p:0,when:'冬季缆车是否运行、时间 {{!}}',dur:'2–3 小时',tr:'洞爷湖温泉乘道南巴士（班次少）',see:'火山景观与全景（天气好时）',fee:'{{!}}',tip:'D5 当天时间不足，不建议加；若多留一天可考虑。',w:'优先级低：冬季交通与开放不确定。',link:U.toyaGuide,lt:'参考指南'},
+  {n:'温泉街灯饰隧道',kind:'toya',pri:'可选',p:0,when:'约 40 万球；去年 2025/11/1–2026/4/27 {{!}}',dur:'30 分钟',tr:'温泉街中心“にぎわい広場”',see:'LED 隧道，夜晚散步顺路',fee:'免费',tip:'晚餐后去最合适。',w:'冬花火 12 月没有，这个是替代。',link:U.fwVH,lt:'活动页'}
+ ]}
+];
+$('spotlist').innerHTML=SPOTS.map(a=>`<h3 class="area-t">${a.area}</h3><div class="grid g3">`+a.items.map(s=>`<div class="spot">${fig(s.kind,s.n+'示意图',{src:s.src,credit:s.cr,official:s.official||s.link,seed:s.n.length*17})}<div class="sb"><span class="pri ${s.p?'p1':''}">${s.pri}</span><h3>${s.n}</h3>
+<dl><dt>推荐时间</dt><dd>${f(s.when)}</dd><dt>时长</dt><dd>${f(s.dur)}</dd><dt>交通</dt><dd>${f(s.tr)}</dd><dt>看点</dt><dd>${f(s.see)}</dd><dt>费用</dt><dd>${f(s.fee)}</dd><dt>拍照</dt><dd>${f(s.tip)}</dd><dt>冬季提醒</dt><dd>${f(s.w)}</dd><dt>链接</dt><dd>${f('[['+s.lt+'|'+s.link+']]')}</dd></dl></div></div>`).join('')+`</div>`).join('');
+
+/* ---------- 08 food ---------- */
+const FOOD=[
+ ['汤咖喱','GARAKU 札幌本店','南二条西 2 丁目 6-1 おくむらビル B1（大通站附近）','21 种香料、和风高汤；やわらかチキンレッグと野菜 1,480 日元 {{v}}','约 1,500–1,700 日元','11:30–15:00 / 17:00–20:30，不定休 {{v}}','不接受预约则早到；备选 sitatte 店','[[来源|'+U.garaku+']]'],
+ ['成吉思汗','成吉思汗 だるま 本店','南五条西 4 クリスタルビル 1F（薄野）','生マトン、特制酱汁；隐藏〆：茶泡饭 {{v}}','晚餐人均约 5,000–6,000 日元；午餐约 1,000–2,000 日元（食べログ口径）{{e}}','17:00 起至深夜 {{v}}；电话 011-552-6013','可能排队，周末早到','[[来源|'+U.daruma+']] [[攻略|'+U.darumaBlog+']]'],
+ ['成吉思汗（备选）','ひげのうし 南5条店','南 5 条西 4 丁目 サンヨービル（薄野站步行约 5 分钟）','鍋与网烤两种吃法、半包间','约 4,000–6,000 日元 {{e}}','17:00–23:30（LO 23:00），年末年始休 {{v}}','电话 011-200-0293','[[来源|https://tabiiro.jp/gourmet/article/sapporo-jingisukan/]]'],
+ ['札幌拉面','えびそば一幻 総本店','札幌市内（地址、预订以官网/地图为准 {{!}}）','虾汤拉面','约 1,200–1,600 日元 {{e}}','{{!}}','常排队，错峰','[[候选来源|'+U.garaku+']]'],
+ ['小樽海鲜/寿司','北のどんぶり屋 滝波食堂 · 函太郎 小樽店','小樽（三角市场/寿司屋通り周边，具体地址 {{!}}）','海鲜丼、寿司','约 2,000–4,000 日元 {{e}}','{{!}}','冬季中午相对好订','[[来源|https://livejapan.com/ja/in-hokkaido/in-pref-hokkaido/in-otaru/spot-lj0007820/]]'],
+ ['小樽甜品','LeTAO 本店 · かま栄 工场直售店 · 北菓楼','堺町通一带','奶酪蛋糕、炸鱼糕、年轮蛋糕','约 500–1,500 日元 {{e}}','かま栄：9:00–18:00 {{v}}；其余 {{!}}','—','[[来源|https://www.mapple.net/region/a0102010400_g02000000/spot/]]'],
+ ['温泉旅馆餐','登别 / 洞爷湖酒店晚餐','酒店内','自助（含蟹/海鲜丼）或会席（如“滝本御膳”）','含在 1 泊 2 食价格中','18:00–20:00 {{v}}','提前选餐种与时间','[[来源|'+U.takiList+']]']
+];
+$('foodtable').innerHTML=`<thead><tr><th>类型</th><th>店铺</th><th>地址/位置</th><th>特色</th><th>价格</th><th>营业时间</th><th>预约/备注</th><th>来源</th></tr></thead><tbody>`+FOOD.map(r=>`<tr>${r.map(c=>`<td>${f(c)}</td>`).join('')}</tr>`).join('')+`</tbody>`;
+$('foodcats').innerHTML=[
+['海鲜丼/寿司/蟹料理','札幌与小樽都有；蟹料理价格浮动大，建议订位并问清“蟹重/套餐内容”。'],
+['札幌拉面','味噌拉面为代表；冬季人多，推荐开店时到。'],
+['白色恋人 / 六花亭 / Royce / LeTAO','机场与札幌站商圈都能买；品牌与商品为常见选择，具体价格与店铺营业时间 {{!}}。']
+].map(c=>`<div class="card"><h3>${c[0]}</h3><p>${f(c[1])}</p></div>`).join('');
+
+/* ---------- 09 budget ---------- */
+const TIERS=[
+ {k:'经济型',fl:2800,sap:14000,nob:20000,toy:16000,tr:30000,fd:30000,at:6000,sh:30000,ins:800,bf:1500},
+ {k:'舒适型',fl:3600,sap:24000,nob:31000,toy:24000,tr:36000,fd:50000,at:12000,sh:60000,ins:800,bf:2500},
+ {k:'品质型',fl:5500,sap:38000,nob:45000,toy:40000,tr:50000,fd:85000,at:25000,sh:120000,ins:800,bf:4000}
+];
+function calc(rate){
+  return TIERS.map(t=>{
+    const flight=t.fl*2, jp={sap:t.sap*4,nob:t.nob*2,toy:t.toy*2,tr:t.tr,fd:t.fd*2,at:t.at,sh:t.sh};
+    const jpTotal=Object.values(jp).reduce((a,b)=>a+b,0);
+    const cny={flight, sap:jp.sap*rate/100, nob:jp.nob*rate/100, toy:jp.toy*rate/100, tr:jp.tr*rate/100, fd:jp.fd*rate/100, at:jp.at*rate/100, sh:jp.sh*rate/100, ins:t.ins, bf:t.bf};
+    const total=Object.values(cny).reduce((a,b)=>a+b,0);
+    return {t,jp,jpTotal,cny,total};
+  });
+}
+const fmt=n=>Math.round(n).toLocaleString('zh-CN');
+function renderBud(){
+  const rate=parseFloat($('rate').value)||4.7, r=calc(rate);
+  const rows=[
+   ['往返机票（2 人）','flight','估算；未获取实时票价 {{e}}'],
+   ['札幌酒店（4 晚，每晚每间）','sap','经济/舒适/品质：14,000 / 24,000 / 38,000 日元 {{e}}'],
+   ['登别温泉旅馆（1 晚 2 食，2 人）','nob','每人 20,000 / 31,000 / 45,000 日元；舒适/品质参考第一泷本馆标价 31,000/40,000 日元起 {{e}}'],
+   ['洞爷湖温泉酒店（1 晚 2 食，2 人）','toy','每人 16,000 / 24,000 / 40,000 日元 {{e}}'],
+   ['JR 与巴士（含机场、小樽、登别、洞爷湖、札幌）','tr','全程交通合计 30,000 / 36,000 / 50,000 日元（含少量出租车与指定席）{{e}}'],
+   ['餐饮（酒店餐之外）','fd','每人 30,000 / 50,000 / 85,000 日元 {{e}}'],
+   ['景点门票与体验','at','2 人合计 6,000 / 12,000 / 25,000 日元 {{e}}'],
+   ['购物与伴手礼','sh','30,000 / 60,000 / 120,000 日元 {{e}}'],
+   ['签证/保险/网络等','ins','按人民币 800 元估算 {{e}}'],
+   ['备用金','bf','1,500 / 2,500 / 4,000 元 {{e}}']
+  ];
+  let h=`<thead><tr><th>项目</th><th class="num">经济型</th><th class="num">舒适型</th><th class="num">品质型</th><th>假设说明</th></tr></thead><tbody>`;
+  rows.forEach(x=>{h+=`<tr><td>${x[0]}</td>${r.map(o=>`<td class="num">¥${fmt(o.cny[x[1]])}</td>`).join('')}<td>${f(x[2])}</td></tr>`});
+  h+=`<tr class="sub"><td>其中日元项目合计（日元）</td>${r.map(o=>`<td class="num">¥${fmt(o.jpTotal)}</td>`).join('')}<td>${f('汇率 100 日元 ≈ '+rate+' 元 {{e}}')}</td></tr>`;
+  h+=`<tr class="total"><td>人民币总计（2 人）</td>${r.map(o=>`<td class="num">¥${fmt(o.total)}</td>`).join('')}<td>人均约：${r.map(o=>'¥'+fmt(o.total/2)).join(' / ')}</td></tr></tbody>`;
+  $('budtable').innerHTML=h;
+  $('budsum').innerHTML=f(`以当前汇率计算：经济型约 <b>¥${fmt(r[0].total)}</b>，舒适型约 <b>¥${fmt(r[1].total)}</b>，品质型约 <b>¥${fmt(r[2].total)}</b>。你的预算区间是 25,000–35,000 元：<b>舒适型落在区间内</b>；经济型低于下限，可把省出的预算升级温泉旅馆；品质型${r[2].total>35000?'<b>超出上限</b>。若要保留“品质型”体验又不超预算，建议：只升级登别或洞爷湖其中一晚、购物降至舒适型水平':'在预算内'}。机票价格对总价影响最大，出发前请以实时价重新代入。 {{e}}`);
+}
+$('budnotes').innerHTML=[
+['经济型假设',['札幌商务酒店；温泉旅馆选基础和室；饮食以拉面/市场/便利店为主。','适合“只想体验温泉但不追求景观”的预算。']],
+['舒适型假设',['札幌 4 星级位置佳酒店；登别、洞爷湖温泉旅馆含 2 食，选中档房型。','本手册推荐方案，对应酒店章节首选。']],
+['品质型假设',['札幌高层景观房；温泉旅馆升级到特别室/湖景房，餐饮以蟹、会席为主。','购物预算较高，需控制。']]
+].map(c=>`<div class="card"><h3>${c[0]}</h3><ul class="clean">${c[1].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+$('rate').addEventListener('input',renderBud);
+$('rateReset').addEventListener('click',()=>{$('rate').value='4.7';renderBud()});
+renderBud();
+
+/* ---------- 10 notes ---------- */
+$('notegrid').innerHTML=[
+['天气与日照',['札幌 12 月日落约 16:00 {{e}}，傍晚出行前把电子设备充满。','洞爷湖周边气温可低至约 -10°C [[来源|'+U.toyaGuide+']]。','暴雪日会同时影响 JR、巴士、航班：行程宁可减项，不要硬撑。']],
+['防滑与行走',['冰面与压实雪是最大风险：带冰爪/防滑鞋底；小步走，手别插口袋。','地狱谷、运河桥面、温泉街坡道尤其湿滑。','拖行李箱在雪地很难：行李尽量轻，重行李寄存札幌酒店。']],
+['温泉礼仪',['先洗后泡；毛巾不入池；不要拍摄他人。','有纹身需提前向酒店确认（部分旅馆有规定）{{!}}。','泡汤前后补水，别在醉酒状态泡汤。']],
+['交通风险',['预留缓冲；关注 JR 运行信息与巴士公司官网。','室兰线 8 月灾害后虽已复驶，仍可能因徐行延误 {{v}}。','错过车就改下一班，不要冒险打黑车/搭便车。']],
+['健康与保险',['购买含雪地活动与航班延误的旅行险 {{!}}。','常用药、暖宝宝、保湿霜带够。','日本医疗费用较高，保存好保险单与酒店地址。']],
+['证件与手续',['护照、签证（如需要）、机票、酒店确认单、Visit Japan Web 二维码。','海关与出入境规定请以官方最新为准 {{!}}。']]
+].map(n=>`<div class="card"><h3>${n[0]}</h3><ul class="clean">${n[1].map(x=>`<li>${f(x)}</li>`).join('')}</ul></div>`).join('');
+
+/* ---------- 11 packing ---------- */
+const PACK=[
+ ['证件与资料',['护照 / 签证（如需要）','机票与电子登机牌截图','酒店/车票确认单（离线保存）','Visit Japan Web 二维码','保险单与紧急联系电话','日元现金 + 信用卡']],
+ ['保暖衣物',['防风防水外套（羽绒或冲锋衣）','保暖内衣/内层（排汗）','毛衣/抓绒中层','保暖裤（防风）','帽子、围巾、手套（可触屏）','保暖袜 + 备用袜','雪地防滑靴 / 冰爪','脖套/口罩（防风）']],
+ ['电子与小物',['手机 + 备用电源','多口充电器 + 转换插头（日本 100V，A 型插头）','充电线','暖宝宝（贴/握）','保温杯','小折叠伞/防水袋','防滑冰爪（可单买）']],
+ ['温泉与个人护理',['小毛巾 / 备用泳衣（如需）','护肤：保湿霜、唇膏、护手霜','常用药、肠胃药、感冒药','隐形眼镜/眼镜','洗漱小件（酒店通常提供）']],
+ ['出发前确认',['12/16、12/22 航班与行李额','JR 北斗/すずらん 12/19、12/20 座席','道南巴士 12/21 洞爷湖→札幌 预约','登别、洞爷湖酒店确认邮件（接驳、餐食、私汤）','札幌酒店寄存行李确认']]
+];
+const CK_KEY='hokkaido2026_ck';
+let ck={};try{ck=JSON.parse(localStorage.getItem(CK_KEY)||'{}')}catch(e){ck={}}
+$('packgrid').innerHTML=PACK.map((g,gi)=>`<div class="card"><h3>${g[0]}</h3><ul class="ck">${g[1].map((x,i)=>{const id='ck'+gi+'_'+i;return `<li><label><input type="checkbox" id="${id}" ${ck[id]?'checked':''}><span>${f(x)}</span></label></li>`}).join('')}</ul></div>`).join('');
+function updP(){
+  const all=document.querySelectorAll('.ck input'), on=document.querySelectorAll('.ck input:checked');
+  $('pcount').textContent=on.length+' / '+all.length;$('pbar').style.width=(all.length?on.length/all.length*100:0)+'%';
+}
+document.querySelectorAll('.ck input').forEach(c=>c.addEventListener('change',()=>{
+  ck[c.id]=c.checked;try{localStorage.setItem(CK_KEY,JSON.stringify(ck))}catch(e){}updP();
+}));
+$('ckreset').addEventListener('click',()=>{ck={};try{localStorage.removeItem(CK_KEY)}catch(e){}document.querySelectorAll('.ck input').forEach(c=>c.checked=false);updP()});
+updP();
+
+/* ---------- 12 links ---------- */
+const LINKS=[
+ ['活动与景点',[
+  ['札幌白色灯饰（北海道官方旅游网站）',U.wi],['白色灯饰官网',U.wio],['慕尼黑圣诞市集（札幌观光）',U.munich],['札幌交通（机场/市内）',U.sapTrans],
+  ['藻岩山缆车官网',U.moiwa],['札幌电视塔（札幌观光）',U.tv],['登别地狱谷（北海道官方旅游网站）',U.jigoku],['登别温泉官网',U.nobSpa],
+  ['小樽 北一硝子三号館（北海道官方）',U.kita],['小樽音乐盒堂（北海道官方）',U.music],['小樽雪灯之路（JNTO，2月）',U.snowlight],['洞爷湖冬花火官网（2月）',U.fireworks]
+ ]],
+ ['交通',[
+  ['JR北海道（英语/中文）',U.jr],['JR北海道 新千岁机场列车说明',U.jrAir],['JR北海道 运行信息（首页）',U.jrOps],['道南巴士',U.donan],
+  ['北海道主要城市间巴士（官方旅游网）',U.intercity],['札幌—洞爷湖 高速巴士停靠（乘换案内，第三方）',U.bus],
+  ['新千岁—北京直飞资料（第三方）',U.flightCTS],['中国航司冬季日本航线变化（AeroRoutes，第三方）',U.flightNW]
+ ]],
+ ['酒店',[
+  ['The Royal Park Canvas Sapporo Odori Park（官方）',U.royal],['JR Tower Hotel Nikko Sapporo（资料页，第三方）',U.nikko],
+  ['第一泷本馆 官网',U.taki],['第一泷本馆 资料页（第三方）',U.takiList],['登别グランドホテル（Jalan，第三方）',U.grandJalan],['洞爷湖万世阁（官方）',U.manse],['Windsor Hotel Toya（KNT，第三方）',U.windsorKnt]
+ ]],
+ ['灾害与交通状况（新闻）',[
+  ['室兰线 9/10 复驶（STV/Yahoo）',U.muroran],['复驶后北斗运行状况（鉄道乗蔵/Yahoo）',U.hokutoDelay]
+ ]],
+ ['美食参考（第三方）',[
+  ['GARAKU 札幌本店',U.garaku],['成吉思汗 だるま 本店',U.daruma],['だるま 攻略',U.darumaBlog]
+ ]],
+ ['图片来源',[
+  ['Wikimedia Commons：大通公园',U.commonsOdori],['Wikimedia Commons：札幌电视塔（雪景）',U.commonsTV],['Wikimedia Commons：札幌电视塔',U.commonsTV1]
+ ]]
+];
+$('linkgrid').innerHTML=LINKS.map(g=>`<div class="card"><h3>${g[0]}</h3><ul class="clean">${g[1].map(l=>`<li><a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a></li>`).join('')}</ul></div>`).join('');
+
+/* ---------- nav behaviour ---------- */
+const navLinks=[...document.querySelectorAll('#navlist a')];
+const secs=NAV.map(n=>document.getElementById(n[0]));
+const dayLinks=[...document.querySelectorAll('#daybar a')];
+const dayEls=DAYS.map(d=>document.getElementById('day'+d.n));
+function onScroll(){
+  const y=window.scrollY+120;let cur=0;
+  secs.forEach((s,i)=>{if(s&&s.offsetTop<=y)cur=i});
+  navLinks.forEach((a,i)=>a.classList.toggle('on',i===cur));
+  let cd=-1;dayEls.forEach((e,i)=>{if(e.offsetTop<=y)cd=i});
+  const inDaily=$('daily').offsetTop<=y&&y<$('hotels').offsetTop;
+  dayLinks.forEach((a,i)=>a.classList.toggle('on',inDaily&&i===cd));
+  $('top').classList.toggle('show',window.scrollY>600);
+}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+$('top').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+window.addEventListener('beforeprint',()=>document.querySelectorAll('details').forEach(d=>d.open=true));
+})();
+</script>
+</body>
+</html>
