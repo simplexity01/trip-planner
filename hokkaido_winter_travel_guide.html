@@ -728,25 +728,25 @@ $('dailylist').innerHTML=DAYS.map(d=>{
 /* ---------- 05 hotels ---------- */
 const HOTELS=[
  {area:'札幌 SAPPORO',title:'城市酒店 · 3+1 晚',list:[
-  {name:'The Royal Park Canvas – Sapporo Odori Park',jp:'ザ ロイヤルパーク キャンバス 札幌大通公園',pick:true,kind:'sapporo',
+  {name:'The Royal Park Canvas – Sapporo Odori Park',jp:'ザ ロイヤルパーク キャンバス 札幌大通公園',pick:true,kind:'sapporo',src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Winter_Night-_Sapporo_TV_Tower.JPG/1920px-Winter_Night-_Sapporo_TV_Tower.JPG',
    loc:'大通公园西 1 丁目，距大通站 23 号出口约 1 分钟，正对札幌电视塔；步行可达二条市场（约 0.4 公里）、时计台、狸小路 [[来源|https://index.japanstation.com/hotel/the-royal-park-canvas-sapporo-odori-park/]]。距离札幌站约 9–15 分钟步行或地铁 1 站。',
    feat:'屋顶木平台（篝火/户外影院等活动随季节变化，{{!}}）、全日餐厅 HOKKAIDO CUISINE「KAMUY」、行李寄存。位置直接对着灯饰与圣诞市集。',
    room:'选高楼层或电视塔方向房（视景以实际房型为准 {{!}}）。',
    meal:'可订早餐；晚餐建议在外面吃。',onsen:'无房内温泉。',price:'官网实时价；预算按每晚约 2.4 万日元估算 {{e}}。',
    url:U.royal,urlt:'官方页',why:'灯饰与市集就在门口，晚上随时回房休息；D4–D5 外宿时可寄存大箱。'},
-  {name:'JR Tower Hotel Nikko Sapporo',jp:'JRタワーホテル日航札幌',pick:false,kind:'hotel',
+  {name:'JR Tower Hotel Nikko Sapporo',jp:'JRタワーホテル日航札幌',pick:false,kind:'hotel',src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Sapporo_Station_at_night.jpg/1920px-Sapporo_Station_at_night.jpg',
    loc:'札幌站直连（JR 塔内），去机场最方便；到大通公园步行约 10–15 分钟 [[资料页|'+U.nikko+']]。',
    feat:'高层景观、法餐 Mikuni、大堂咖啡；站内商圈购物、餐饮集中。',room:'高层城景房（景观与夜景 {{!}}）。',meal:'可订早餐 {{!}}',onsen:'未核实是否有温泉大浴场 {{!}}',price:'官网实时价；预算同样按每晚约 2.4 万日元估算 {{e}}。',
    url:U.nikko,urlt:'资料页（官网请搜索酒店名）',why:'如果你更看重 D1/D6/D7 的交通无缝，这是备选；缺点是离大通灯饰需步行或地铁。'}
  ]},
  {area:'登别 NOBORIBETSU',title:'温泉旅馆 · 1 晚',list:[
-  {name:'Dai-ichi Takimotokan（第一泷本馆）',jp:'第一滝本館',pick:true,kind:'noboribetsu',
+  {name:'Dai-ichi Takimotokan（第一泷本馆）',jp:'第一滝本館',pick:true,kind:'noboribetsu',src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Dai-ichi_Takimotokan.jpg/1920px-Dai-ichi_Takimotokan.jpg',
    loc:'登别温泉街，距地狱谷步行约 10 分钟；JR 登别站 → 道南巴士约 15 分钟到“第一滝本前”下车即到 [[资料页|'+U.takiList+']]。',
    feat:'创业 160 年以上的老字号；约 1,500 坪大浴场，35 个浴槽、5 种泉质，男汤露天可望地狱谷；晚餐有自助与会席可选 {{v}} [[酒店官网|'+U.taki+']]。',
    room:'本馆特别室/和室（含“プレミアム/デラックス”等级，房型以官网为准 {{!}}）。',meal:'1 泊 2 食（自助餐含海鲜、螃蟹类或会席）{{v}}',onsen:'公共温泉为主；房内私汤请向酒店确认 {{!}}',
    price:'参考：デラックス 1 泊 2 食 31,000 日元起、プレミアム 40,000 日元起（均为 2 人 1 室每人价，含税与服务费；更新日期未标注，{{e}}）[[来源|'+U.takiList+']]。',
    url:U.taki,urlt:'官方页（英文）',why:'真正值得“专程入住”的类型：温泉本身就是行程。注：官网信息显示 2027/3/15–4/28 东馆休馆，不影响 12 月 {{v}}。'},
-  {name:'Noboribetsu Grand Hotel（登别グランドホテル）',jp:'祝いの宿 登別グランドホテル',pick:false,kind:'onsen',
+  {name:'Noboribetsu Grand Hotel（登别グランドホテル）',jp:'祝いの宿 登別グランドホテル',pick:false,kind:'onsen',src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Noboribetsu_Grand_Hotel.jpg/1920px-Noboribetsu_Grand_Hotel.jpg',
    loc:'登别温泉街；JR 登别站路线巴士约 15 分钟，距新千岁机场车程约 60 分钟 [[资料页|'+U.grandJalan+']]。',
    feat:'有“登别迎宾馆”之称；罗马式圆顶大浴场（硫黄、食盐、铁泉），庭院瀑布露天风吕，鬼サウナ；晚餐自助 [[资料页|'+U.grandList+']]。',
    room:'可选露天风吕付客室（房型与价格 {{!}}）。',meal:'夕食バイキング：18:00–20:00，可分二部 {{v}}',onsen:'有“露天风呂付客室”类型 {{v}} [[来源|https://icotto.jp/hotels-300/]]',
@@ -754,13 +754,13 @@ const HOTELS=[
    url:U.grandJalan,urlt:'预订页（Jalan）',why:'更偏“度假酒店”气质、浴场设施丰富；若想房内私汤，这里是更接近的候选。预订页写有札幌⇄登别的付费巴士，价格与班次 {{!}}。'}
  ]},
  {area:'洞爷湖 LAKE TOYA',title:'湖景温泉酒店 · 1 晚',list:[
-  {name:'洞爷湖万世阁 Lakeside Terrace',jp:'洞爷湖万世閣ホテルレイクサイドテラス',pick:true,kind:'toya',
+  {name:'洞爷湖万世阁 Lakeside Terrace',jp:'洞爷湖万世閣ホテルレイクサイドテラス',pick:true,kind:'toya',src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Hotel_Grand_Toya_by_tiseb_at_lakeside_of_Toya.jpg/1920px-Hotel_Grand_Toya_by_tiseb_at_lakeside_of_Toya.jpg',
    loc:'洞爷湖温泉街，湖畔；JR 洞爷站乘道南巴士到“中央通”下车即到 [[资料页|https://icotto.jp/presses/9256]]。步行可达湖畔步道与温泉街。',
    feat:'大面积玻璃望湖大堂；顶层大浴场“星之汤”有无边际露天、望洞爷湖与羊蹄山；地下“月之汤”有芬兰桑拿；2024 年新增 lake sauna 区 {{v}} [[资料页|'+U.manseList+']] [[官网|'+U.manse+']]。',
    room:'湖景房优先（视景请选“レイクビュー”类 {{!}}）。',meal:'1 泊 2 食（自助）{{v}}',onsen:'公共温泉；客室露天风吕 {{!}}',
    price:'官网实时价；预算按每人每晚约 2.4 万日元（含 2 食）估算 {{e}}。',
    url:U.manse,urlt:'官方页（英文）',why:'位置在湖边，晚上能散步看灯饰；“星之汤”视野是这家酒店最大的卖点。'},
-  {name:'The Windsor Hotel Toya Resort & Spa',jp:'ザ・ウィンザーホテル洞爷リゾート&スパ',pick:false,kind:'hotel',
+  {name:'The Windsor Hotel Toya Resort & Spa',jp:'ザ・ウィンザーホテル洞爷リゾート&スパ',pick:false,kind:'hotel',src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/130922_Windsor_Hotel_Toya_Resort_%26_Spa_Toyako_Hokkaido_Japan01s3.jpg/1920px-130922_Windsor_Hotel_Toya_Resort_%26_Spa_Toyako_Hokkaido_Japan01s3.jpg',
    loc:'洞爷湖北侧山顶（标高约 625 米），2008 年 G8 峰会会场；JR 洞爷站有需预约的接驳车约 40 分钟，车程约 2 小时可自新千岁机场到达 {{v}} [[资料页|'+U.windsorKnt+']]。',
    feat:'大堂望湖，日式数寄屋造温泉“山泉”（宿客免费，露天风吕与桧风吕男女日替换），米其林星级铁板烧、9 个餐饮空间 {{v}} [[资料页|'+U.windsorList+']]。',
    room:'ジュニアスイート（约 58 平方米）/ スーペリア（约 40 平方米）{{v}}',meal:'多家餐厅，房价是否含餐视方案 {{!}}',onsen:'公共温泉 山泉；房内私汤 {{!}}',
@@ -768,7 +768,7 @@ const HOTELS=[
    url:U.windsorKnt,urlt:'资料页（官网请搜索酒店名）',why:'更偏“酒店本身即目的地”的度假体验。缺点：离湖畔与温泉街远，D5 下午不适合散步。'}
  ]}
 ];
-$('hotellist').innerHTML=HOTELS.map(g=>`<h3 class="areah">${g.area}<small>${g.title}</small></h3>`+g.list.map(h=>`<div class="hotel">${fig(h.kind,h.name+'示意图',{official:h.url,seed:h.name.length*5})}<div class="hb"><div class="area">${g.area}</div><h3>${h.name}${h.pick?'<span class="pick">首选</span>':''}</h3>
+$('hotellist').innerHTML=HOTELS.map(g=>`<h3 class="areah">${g.area}<small>${g.title}</small></h3>`+g.list.map(h=>`<div class="hotel">${fig(h.kind,h.name+'示意图',{src:h.src,official:h.url,seed:h.name.length*5})}<div class="hb"><div class="area">${g.area}</div><h3>${h.name}${h.pick?'<span class="pick">首选</span>':''}</h3>
 <p style="color:var(--mute);margin:0 0 6px">${h.jp}</p>
 <dl class="kv"><dt>位置交通</dt><dd>${f(h.loc)}</dd><dt>特色</dt><dd>${f(h.feat)}</dd><dt>推荐房型</dt><dd>${f(h.room)}</dd><dt>餐食</dt><dd>${f(h.meal)}</dd><dt>私汤</dt><dd>${f(h.onsen)}</dd><dt>价格</dt><dd>${f(h.price)}</dd><dt>预订</dt><dd>${f('[['+h.urlt+'|'+h.url+']]')}</dd></dl>
 <p><b>为什么适合：</b>${f(h.why)}</p></div></div>`).join('')).join('');
